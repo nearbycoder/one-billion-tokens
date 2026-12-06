@@ -1,0 +1,2436 @@
+{
+  "Palace_Indigo": {
+    "hex": "#c4c8d0",
+    "metallic": 0.0,
+    "smooth": 0.12,
+    "emission": 0.0,
+    "bump": "brick"
+  },
+  "Palace_Navy": {
+    "hex": "#686a70",
+    "metallic": 0.04,
+    "smooth": 0.16,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Palace_Teal": {
+    "hex": "#1f363c",
+    "metallic": 0.0,
+    "smooth": 0.18,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Palace_Emerald": {
+    "hex": "#243630",
+    "metallic": 0.0,
+    "smooth": 0.2,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Palace_Burgundy": {
+    "hex": "#3b1f26",
+    "metallic": 0.0,
+    "smooth": 0.14,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Palace_Velvet": {
+    "hex": "#2a1c28",
+    "metallic": 0.0,
+    "smooth": 0.12,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Palace_Violet": {
+    "hex": "#22202e",
+    "metallic": 0.02,
+    "smooth": 0.18,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Palace_Sapphire": {
+    "hex": "#1c2633",
+    "metallic": 0.08,
+    "smooth": 0.24,
+    "emission": 0.0,
+    "bump": "metal"
+  },
+  "Palace_Cream": {
+    "hex": "#948a78",
+    "metallic": 0.0,
+    "smooth": 0.16,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Palace_Terrazzo": {
+    "hex": "#6b6355",
+    "metallic": 0.0,
+    "smooth": 0.18,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Palace_Marble": {
+    "hex": "#808288",
+    "metallic": 0.04,
+    "smooth": 0.18,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Dome_Night": {
+    "hex": "#14161b",
+    "metallic": 0.06,
+    "smooth": 0.16,
+    "emission": 0.0,
+    "bump": "metal"
+  },
+  "Wood_Panel": {
+    "hex": "#c8bca8",
+    "metallic": 0.0,
+    "smooth": 0.18,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Duct_Galv": {
+    "hex": "#4e545c",
+    "metallic": 0.42,
+    "smooth": 0.28,
+    "emission": 0.0,
+    "bump": "metal"
+  },
+  "Rust_Iron": {
+    "hex": "#4d3528",
+    "metallic": 0.35,
+    "smooth": 0.2,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Leather_Worn": {
+    "hex": "#4a3122",
+    "metallic": 0.0,
+    "smooth": 0.24,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Leather_Dark": {
+    "hex": "#221c18",
+    "metallic": 0.0,
+    "smooth": 0.22,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Flannel_Sleeve": {
+    "hex": "#2b2326",
+    "metallic": 0.0,
+    "smooth": 0.1,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Skin_Worn": {
+    "hex": "#b88b6e",
+    "metallic": 0.0,
+    "smooth": 0.18,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Iron_Dark": {
+    "hex": "#1d2026",
+    "metallic": 0.56,
+    "smooth": 0.28,
+    "emission": 0.0,
+    "bump": "metal"
+  },
+  "Ceramic_White": {
+    "hex": "#c4bfb2",
+    "metallic": 0.0,
+    "smooth": 0.42,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Gauge_Face": {
+    "hex": "#cfc7b2",
+    "metallic": 0.0,
+    "smooth": 0.38,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Poster_Art": {
+    "hex": "#ffffff",
+    "metallic": 0.0,
+    "smooth": 0.16,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Poster_Space": {
+    "hex": "#ffffff",
+    "metallic": 0.0,
+    "smooth": 0.16,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Marquee_Exchange": {
+    "hex": "#ffffff",
+    "metallic": 0.0,
+    "smooth": 0.32,
+    "emission": 0.72,
+    "bump": "none"
+  },
+  "Carpet_80s": {
+    "hex": "#d6d4cf",
+    "metallic": 0.0,
+    "smooth": 0.08,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "CRT_Game": {
+    "hex": "#ffffff",
+    "metallic": 0.0,
+    "smooth": 0.46,
+    "emission": 0.68,
+    "bump": "none"
+  },
+  "CRT_Shooter": {
+    "hex": "#ffffff",
+    "metallic": 0.0,
+    "smooth": 0.46,
+    "emission": 0.72,
+    "bump": "none"
+  },
+  "Cab_SideArt": {
+    "hex": "#d8d4cc",
+    "metallic": 0.0,
+    "smooth": 0.22,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Vault_Concrete": {
+    "hex": "#3a3a38",
+    "metallic": 0.0,
+    "smooth": 0.16,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Vault_Brick": {
+    "hex": "#343235",
+    "metallic": 0.0,
+    "smooth": 0.14,
+    "emission": 0.0,
+    "bump": "brick"
+  },
+  "Vault_Slate": {
+    "hex": "#292d34",
+    "metallic": 0.06,
+    "smooth": 0.2,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Vault_Dark": {
+    "hex": "#181a20",
+    "metallic": 0.1,
+    "smooth": 0.22,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Vault_Plinth": {
+    "hex": "#2e3036",
+    "metallic": 0.04,
+    "smooth": 0.18,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Steel_Tread": {
+    "hex": "#24272d",
+    "metallic": 0.35,
+    "smooth": 0.26,
+    "emission": 0.0,
+    "bump": "grip"
+  },
+  "Steel_Beam": {
+    "hex": "#353a42",
+    "metallic": 0.48,
+    "smooth": 0.28,
+    "emission": 0.0,
+    "bump": "metal"
+  },
+  "Steel_Bright": {
+    "hex": "#7a808a",
+    "metallic": 0.58,
+    "smooth": 0.38,
+    "emission": 0.0,
+    "bump": "metal"
+  },
+  "Chrome": {
+    "hex": "#9aa0aa",
+    "metallic": 0.72,
+    "smooth": 0.52,
+    "emission": 0.0,
+    "bump": "metal"
+  },
+  "Brass": {
+    "hex": "#947338",
+    "metallic": 0.62,
+    "smooth": 0.36,
+    "emission": 0.0,
+    "bump": "metal"
+  },
+  "Brass_Dark": {
+    "hex": "#5c4420",
+    "metallic": 0.54,
+    "smooth": 0.28,
+    "emission": 0.0,
+    "bump": "metal"
+  },
+  "Copper": {
+    "hex": "#8a4e32",
+    "metallic": 0.58,
+    "smooth": 0.34,
+    "emission": 0.0,
+    "bump": "metal"
+  },
+  "Gold": {
+    "hex": "#a8843a",
+    "metallic": 0.66,
+    "smooth": 0.4,
+    "emission": 0.0,
+    "bump": "metal"
+  },
+  "Cobalt_Metal": {
+    "hex": "#2d4a6e",
+    "metallic": 0.45,
+    "smooth": 0.32,
+    "emission": 0.0,
+    "bump": "metal"
+  },
+  "Prismatic_Trim": {
+    "hex": "#6e4b7d",
+    "metallic": 0.36,
+    "smooth": 0.3,
+    "emission": 0.0,
+    "bump": "metal"
+  },
+  "Enamel_Teal": {
+    "hex": "#1e5761",
+    "metallic": 0.0,
+    "smooth": 0.3,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Enamel_TealDk": {
+    "hex": "#13333b",
+    "metallic": 0.02,
+    "smooth": 0.26,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Enamel_Cream": {
+    "hex": "#b8aa8f",
+    "metallic": 0.0,
+    "smooth": 0.24,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Enamel_Coral": {
+    "hex": "#9e3c35",
+    "metallic": 0.0,
+    "smooth": 0.3,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Enamel_Red": {
+    "hex": "#8c282e",
+    "metallic": 0.02,
+    "smooth": 0.32,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Enamel_Blue": {
+    "hex": "#265285",
+    "metallic": 0.02,
+    "smooth": 0.32,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Enamel_Amber": {
+    "hex": "#a87625",
+    "metallic": 0.0,
+    "smooth": 0.28,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Enamel_Navy": {
+    "hex": "#1a2030",
+    "metallic": 0.04,
+    "smooth": 0.26,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Enamel_Plum": {
+    "hex": "#3a2247",
+    "metallic": 0.02,
+    "smooth": 0.28,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Enamel_Mint": {
+    "hex": "#256e57",
+    "metallic": 0.0,
+    "smooth": 0.28,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Enamel_Pink": {
+    "hex": "#8c325e",
+    "metallic": 0.02,
+    "smooth": 0.3,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Rubber_Dark": {
+    "hex": "#16171c",
+    "metallic": 0.0,
+    "smooth": 0.14,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Glove_Arcade": {
+    "hex": "#272b38",
+    "metallic": 0.0,
+    "smooth": 0.22,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Glove_Trim": {
+    "hex": "#b87d28",
+    "metallic": 0.0,
+    "smooth": 0.26,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Wood_Handle": {
+    "hex": "#6e4829",
+    "metallic": 0.0,
+    "smooth": 0.22,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Screen_Dark": {
+    "hex": "#0a0e14",
+    "metallic": 0.04,
+    "smooth": 0.52,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Glass": {
+    "hex": "#6c828c",
+    "metallic": 0.0,
+    "smooth": 0.62,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Neon_Amber": {
+    "hex": "#e8a33a",
+    "metallic": 0.0,
+    "smooth": 0.3,
+    "emission": 1.55,
+    "bump": "none"
+  },
+  "Neon_Warm": {
+    "hex": "#e6c98c",
+    "metallic": 0.0,
+    "smooth": 0.3,
+    "emission": 1.65,
+    "bump": "none"
+  },
+  "Neon_Cyan": {
+    "hex": "#2ec2d6",
+    "metallic": 0.0,
+    "smooth": 0.3,
+    "emission": 1.85,
+    "bump": "none"
+  },
+  "Neon_Magenta": {
+    "hex": "#d93898",
+    "metallic": 0.0,
+    "smooth": 0.3,
+    "emission": 1.85,
+    "bump": "none"
+  },
+  "Neon_Lime": {
+    "hex": "#3ec465",
+    "metallic": 0.0,
+    "smooth": 0.3,
+    "emission": 1.7,
+    "bump": "none"
+  },
+  "Neon_Coral": {
+    "hex": "#d95238",
+    "metallic": 0.0,
+    "smooth": 0.3,
+    "emission": 1.75,
+    "bump": "none"
+  },
+  "Neon_Gold": {
+    "hex": "#e0b340",
+    "metallic": 0.0,
+    "smooth": 0.3,
+    "emission": 1.8,
+    "bump": "none"
+  },
+  "Neon_Sky": {
+    "hex": "#9bb4bf",
+    "metallic": 0.0,
+    "smooth": 0.3,
+    "emission": 1.25,
+    "bump": "none"
+  },
+  "Backlit_Sunset": {
+    "hex": "#b86335",
+    "metallic": 0.0,
+    "smooth": 0.3,
+    "emission": 1.05,
+    "bump": "none"
+  },
+  "Backlit_Teal": {
+    "hex": "#207885",
+    "metallic": 0.0,
+    "smooth": 0.3,
+    "emission": 0.95,
+    "bump": "none"
+  },
+  "Backlit_Violet": {
+    "hex": "#69389e",
+    "metallic": 0.0,
+    "smooth": 0.3,
+    "emission": 1.05,
+    "bump": "none"
+  },
+  "Floor0_Tile": {
+    "hex": "#d6d4cf",
+    "metallic": 0.0,
+    "smooth": 0.08,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Floor1_Tile": {
+    "hex": "#a8a290",
+    "metallic": 0.0,
+    "smooth": 0.18,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Floor2_Tile": {
+    "hex": "#868a96",
+    "metallic": 0.04,
+    "smooth": 0.16,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Floor3_Tile": {
+    "hex": "#9e747c",
+    "metallic": 0.0,
+    "smooth": 0.14,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Floor4_Tile": {
+    "hex": "#768290",
+    "metallic": 0.3,
+    "smooth": 0.24,
+    "emission": 0.0,
+    "bump": "grip"
+  },
+  "Floor5_Tile": {
+    "hex": "#828678",
+    "metallic": 0.04,
+    "smooth": 0.15,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Lobby_Tile": {
+    "hex": "#d6d4cf",
+    "metallic": 0.0,
+    "smooth": 0.08,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Cab_Chrome": {
+    "hex": "#eef1f5",
+    "metallic": 1.0,
+    "smooth": 0.9,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Cab_ChromeSatin": {
+    "hex": "#c3cad3",
+    "metallic": 0.92,
+    "smooth": 0.7,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Cab_Steel": {
+    "hex": "#6f7884",
+    "metallic": 0.85,
+    "smooth": 0.56,
+    "emission": 0.0,
+    "bump": "metal",
+    "tex": "",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Cab_Gold": {
+    "hex": "#f4c24f",
+    "metallic": 0.95,
+    "smooth": 0.8,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Cab_PusherTop": {
+    "hex": "#d4dae2",
+    "metallic": 0.8,
+    "smooth": 0.66,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "DeckGraphics.png",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Cab_EnamelNavy": {
+    "hex": "#1c2347",
+    "metallic": 0.1,
+    "smooth": 0.78,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Cab_EnamelInk": {
+    "hex": "#11152b",
+    "metallic": 0.12,
+    "smooth": 0.74,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Cab_EnamelCream": {
+    "hex": "#f3ead6",
+    "metallic": 0.0,
+    "smooth": 0.74,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Cab_EnamelRed": {
+    "hex": "#e0283d",
+    "metallic": 0.05,
+    "smooth": 0.8,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Cab_CeilRed": {
+    "hex": "#8f1a2b",
+    "metallic": 0.1,
+    "smooth": 0.74,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Cab_ChevYellow": {
+    "hex": "#ffc414",
+    "metallic": 0.0,
+    "smooth": 0.76,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Cab_ChevInk": {
+    "hex": "#16171d",
+    "metallic": 0.1,
+    "smooth": 0.7,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Cab_SlotDark": {
+    "hex": "#0a0c12",
+    "metallic": 0.3,
+    "smooth": 0.42,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Cab_Rubber": {
+    "hex": "#191a20",
+    "metallic": 0.0,
+    "smooth": 0.38,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Cab_Accent0": {
+    "hex": "#14b8b2",
+    "metallic": 0.05,
+    "smooth": 0.8,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Cab_Accent1": {
+    "hex": "#6c3fd8",
+    "metallic": 0.05,
+    "smooth": 0.8,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Cab_Accent2": {
+    "hex": "#ff6a12",
+    "metallic": 0.05,
+    "smooth": 0.8,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Cab_Accent3": {
+    "hex": "#7fd02a",
+    "metallic": 0.05,
+    "smooth": 0.8,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Cab_Accent4": {
+    "hex": "#ec2f9d",
+    "metallic": 0.05,
+    "smooth": 0.8,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Cab_Accent5": {
+    "hex": "#c0142c",
+    "metallic": 0.05,
+    "smooth": 0.8,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Cab_Deck0": {
+    "hex": "#8ecdca",
+    "metallic": 0.25,
+    "smooth": 0.52,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "DeckGraphics.png",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Cab_Deck1": {
+    "hex": "#a89ad8",
+    "metallic": 0.25,
+    "smooth": 0.52,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "DeckGraphics.png",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Cab_Deck2": {
+    "hex": "#e6a986",
+    "metallic": 0.25,
+    "smooth": 0.52,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "DeckGraphics.png",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Cab_Deck3": {
+    "hex": "#afd08a",
+    "metallic": 0.25,
+    "smooth": 0.52,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "DeckGraphics.png",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Cab_Deck4": {
+    "hex": "#da94c2",
+    "metallic": 0.25,
+    "smooth": 0.52,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "DeckGraphics.png",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Cab_Deck5": {
+    "hex": "#d48a8f",
+    "metallic": 0.25,
+    "smooth": 0.52,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "DeckGraphics.png",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Cab_Tread": {
+    "hex": "#ffffff",
+    "metallic": 0.55,
+    "smooth": 0.62,
+    "emission": 0.0,
+    "bump": "grip",
+    "tex": "TreadPlate.png",
+    "texMode": 2,
+    "texTile": 0.5,
+    "crisp": false
+  },
+  "Cab_SafetyLine": {
+    "hex": "#ffd21c",
+    "metallic": 0.0,
+    "smooth": 0.62,
+    "emission": 0.45,
+    "bump": "none",
+    "tex": "",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Cab_Hazard": {
+    "hex": "#ffffff",
+    "metallic": 0.05,
+    "smooth": 0.62,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "HazardStripes.png",
+    "texMode": 2,
+    "texTile": 0.4,
+    "crisp": true
+  },
+  "Cab_PushDecal": {
+    "hex": "#ffffff",
+    "metallic": 0.0,
+    "smooth": 0.66,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "PushStencil.png",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Cab_Bulb": {
+    "hex": "#ffe2a8",
+    "metallic": 0.0,
+    "smooth": 0.6,
+    "emission": 2.6,
+    "bump": "none"
+  },
+  "Cab_BulbAmber": {
+    "hex": "#ffa531",
+    "metallic": 0.0,
+    "smooth": 0.6,
+    "emission": 2.4,
+    "bump": "none"
+  },
+  "Cab_LightStrip": {
+    "hex": "#ffc977",
+    "metallic": 0.0,
+    "smooth": 0.55,
+    "emission": 1.7,
+    "bump": "none"
+  },
+  "Cab_LightBar": {
+    "hex": "#ffd9a0",
+    "metallic": 0.0,
+    "smooth": 0.5,
+    "emission": 1.45,
+    "bump": "none"
+  },
+  "Cab_SlotGlow": {
+    "hex": "#ff7a2e",
+    "metallic": 0.0,
+    "smooth": 0.5,
+    "emission": 1.1,
+    "bump": "none"
+  },
+  "Cab_LampRed": {
+    "hex": "#ff3b4e",
+    "metallic": 0.0,
+    "smooth": 0.6,
+    "emission": 2.2,
+    "bump": "none"
+  },
+  "Cab_LampAmber": {
+    "hex": "#ffb02e",
+    "metallic": 0.0,
+    "smooth": 0.6,
+    "emission": 2.2,
+    "bump": "none"
+  },
+  "Cab_BumperGlow": {
+    "hex": "#ffe6c2",
+    "metallic": 0.0,
+    "smooth": 0.7,
+    "emission": 1.5,
+    "bump": "none"
+  },
+  "Cab_SpinOrange": {
+    "hex": "#ff6d16",
+    "metallic": 0.05,
+    "smooth": 0.78,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Cab_SpinCream": {
+    "hex": "#fff1d6",
+    "metallic": 0.0,
+    "smooth": 0.78,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Cab_Backdrop": {
+    "hex": "#ffffff",
+    "metallic": 0.0,
+    "smooth": 0.0,
+    "emission": 1.0,
+    "bump": "none",
+    "tex": "GiantArcadePano.png",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Cab_BackdropFloor": {
+    "hex": "#160e24",
+    "metallic": 0.0,
+    "smooth": 0.1,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "CabH_Chrome": {
+    "hex": "#e8edf4",
+    "metallic": 0.96,
+    "smooth": 0.88,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "CabH_ChromeDark": {
+    "hex": "#a3acb9",
+    "metallic": 0.92,
+    "smooth": 0.74,
+    "emission": 0.0,
+    "bump": "metal"
+  },
+  "CabH_Gunmetal": {
+    "hex": "#3b4350",
+    "metallic": 0.78,
+    "smooth": 0.58,
+    "emission": 0.0,
+    "bump": "metal"
+  },
+  "CabH_Gold": {
+    "hex": "#f5bf48",
+    "metallic": 0.95,
+    "smooth": 0.8,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "CabH_Copper": {
+    "hex": "#e3895a",
+    "metallic": 0.92,
+    "smooth": 0.7,
+    "emission": 0.0,
+    "bump": "metal"
+  },
+  "CabH_Red": {
+    "hex": "#e5374b",
+    "metallic": 0.06,
+    "smooth": 0.84,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "CabH_RedDeep": {
+    "hex": "#a81d39",
+    "metallic": 0.06,
+    "smooth": 0.8,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "CabH_Navy": {
+    "hex": "#1f2b62",
+    "metallic": 0.1,
+    "smooth": 0.8,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "CabH_Purple": {
+    "hex": "#6a3fd8",
+    "metallic": 0.08,
+    "smooth": 0.82,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "CabH_Teal": {
+    "hex": "#1fb9ae",
+    "metallic": 0.06,
+    "smooth": 0.82,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "CabH_Blue": {
+    "hex": "#2f6ce8",
+    "metallic": 0.06,
+    "smooth": 0.84,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "CabH_Cream": {
+    "hex": "#f7edd6",
+    "metallic": 0.02,
+    "smooth": 0.74,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "CabH_Yellow": {
+    "hex": "#ffc22b",
+    "metallic": 0.04,
+    "smooth": 0.8,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "CabH_Black": {
+    "hex": "#16181f",
+    "metallic": 0.12,
+    "smooth": 0.72,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "CabH_Rubber": {
+    "hex": "#1d1e26",
+    "metallic": 0.0,
+    "smooth": 0.3,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "CabH_Recess": {
+    "hex": "#120c12",
+    "metallic": 0.1,
+    "smooth": 0.35,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "CabH_ArcadeWall": {
+    "hex": "#ffffff",
+    "metallic": 0.0,
+    "smooth": 0.42,
+    "emission": 0.32,
+    "bump": "none",
+    "tex": "ArcadeWall.png",
+    "texMode": 2,
+    "texTile": 0.125,
+    "crisp": false
+  },
+  "CabH_PosterComet": {
+    "hex": "#ffffff",
+    "metallic": 0.0,
+    "smooth": 0.7,
+    "emission": 0.22,
+    "bump": "none",
+    "tex": "PosterCoinComet.png",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": false
+  },
+  "CabH_PosterBlaster": {
+    "hex": "#ffffff",
+    "metallic": 0.0,
+    "smooth": 0.7,
+    "emission": 0.22,
+    "bump": "none",
+    "tex": "PosterStarBlaster.png",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": false
+  },
+  "CabH_DeckPlate": {
+    "hex": "#8a929c",
+    "metallic": 0.7,
+    "smooth": 0.55,
+    "emission": 0.0,
+    "bump": "grip",
+    "tex": "DeckGraphics.png",
+    "texMode": 2,
+    "texTile": 0.5,
+    "crisp": false
+  },
+  "CabH_Tread": {
+    "hex": "#dfe4ea",
+    "metallic": 0.7,
+    "smooth": 0.5,
+    "emission": 0.0,
+    "bump": "grip",
+    "tex": "TreadPlate.png",
+    "texMode": 2,
+    "texTile": 1.0,
+    "crisp": false
+  },
+  "CabH_Hazard": {
+    "hex": "#ffffff",
+    "metallic": 0.05,
+    "smooth": 0.62,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "HazardStripes.png",
+    "texMode": 2,
+    "texTile": 0.6,
+    "crisp": false
+  },
+  "CabH_HazardUV": {
+    "hex": "#ffffff",
+    "metallic": 0.05,
+    "smooth": 0.62,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "HazardStripes.png",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": false
+  },
+  "CabH_WheelFace": {
+    "hex": "#ffffff",
+    "metallic": 0.0,
+    "smooth": 0.72,
+    "emission": 0.35,
+    "bump": "none",
+    "tex": "WheelFace.png",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "CabH_PayoutSign": {
+    "hex": "#ffffff",
+    "metallic": 0.0,
+    "smooth": 0.6,
+    "emission": 1.1,
+    "bump": "none",
+    "tex": "PayoutSign.png",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "CabH_LedPanel": {
+    "hex": "#07090f",
+    "metallic": 0.3,
+    "smooth": 0.9,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "CabH_GaugeFace": {
+    "hex": "#fbf3dd",
+    "metallic": 0.0,
+    "smooth": 0.62,
+    "emission": 0.28,
+    "bump": "none"
+  },
+  "CabH_Bulb": {
+    "hex": "#ffe2a4",
+    "metallic": 0.0,
+    "smooth": 0.6,
+    "emission": 2.6,
+    "bump": "none"
+  },
+  "CabH_ChaseA": {
+    "hex": "#ffcf5a",
+    "metallic": 0.0,
+    "smooth": 0.6,
+    "emission": 2.4,
+    "bump": "none"
+  },
+  "CabH_ChaseB": {
+    "hex": "#ff5fae",
+    "metallic": 0.0,
+    "smooth": 0.6,
+    "emission": 2.4,
+    "bump": "none"
+  },
+  "CabH_LedTeal": {
+    "hex": "#3cf2e2",
+    "metallic": 0.0,
+    "smooth": 0.6,
+    "emission": 2.4,
+    "bump": "none"
+  },
+  "CabH_LedPink": {
+    "hex": "#ff4fb0",
+    "metallic": 0.0,
+    "smooth": 0.6,
+    "emission": 2.4,
+    "bump": "none"
+  },
+  "CabH_LedAmber": {
+    "hex": "#ffab38",
+    "metallic": 0.0,
+    "smooth": 0.6,
+    "emission": 2.4,
+    "bump": "none"
+  },
+  "CabH_LedWhite": {
+    "hex": "#e9f5ff",
+    "metallic": 0.0,
+    "smooth": 0.6,
+    "emission": 2.2,
+    "bump": "none"
+  },
+  "CabH_LedWarm": {
+    "hex": "#ffe1a6",
+    "metallic": 0.0,
+    "smooth": 0.6,
+    "emission": 2.2,
+    "bump": "none"
+  },
+  "CabH_LedRed": {
+    "hex": "#ff3b3b",
+    "metallic": 0.0,
+    "smooth": 0.6,
+    "emission": 2.6,
+    "bump": "none"
+  },
+  "CabH_LedGreen": {
+    "hex": "#4dff7a",
+    "metallic": 0.0,
+    "smooth": 0.6,
+    "emission": 2.6,
+    "bump": "none"
+  },
+  "CabH_SlotGlow": {
+    "hex": "#ff8f2e",
+    "metallic": 0.0,
+    "smooth": 0.5,
+    "emission": 2.2,
+    "bump": "none"
+  },
+  "CabH_SlotHot": {
+    "hex": "#ffd47a",
+    "metallic": 0.0,
+    "smooth": 0.5,
+    "emission": 3.4,
+    "bump": "none"
+  },
+  "Env_Teal": {
+    "hex": "#2f7a74",
+    "metallic": 0.04,
+    "smooth": 0.38,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Env_TealBlock": {
+    "hex": "#2e7570",
+    "metallic": 0.0,
+    "smooth": 0.3,
+    "emission": 0.0,
+    "bump": "brick"
+  },
+  "Env_TealDark": {
+    "hex": "#1b4a47",
+    "metallic": 0.1,
+    "smooth": 0.36,
+    "emission": 0.0,
+    "bump": "metal"
+  },
+  "Env_Green": {
+    "hex": "#2f6248",
+    "metallic": 0.04,
+    "smooth": 0.36,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Env_Navy": {
+    "hex": "#25335a",
+    "metallic": 0.04,
+    "smooth": 0.36,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Env_Plum": {
+    "hex": "#55305f",
+    "metallic": 0.04,
+    "smooth": 0.4,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Env_Maroon": {
+    "hex": "#8a2639",
+    "metallic": 0.02,
+    "smooth": 0.42,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Env_MaroonDark": {
+    "hex": "#521824",
+    "metallic": 0.02,
+    "smooth": 0.36,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Env_Cream": {
+    "hex": "#ecdcb4",
+    "metallic": 0.0,
+    "smooth": 0.36,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Env_Steel": {
+    "hex": "#5d666e",
+    "metallic": 0.45,
+    "smooth": 0.38,
+    "emission": 0.0,
+    "bump": "metal"
+  },
+  "Env_Iron": {
+    "hex": "#2a3036",
+    "metallic": 0.4,
+    "smooth": 0.36,
+    "emission": 0.0,
+    "bump": "metal"
+  },
+  "Env_Rubber": {
+    "hex": "#1d1d22",
+    "metallic": 0.0,
+    "smooth": 0.22,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Env_Deck": {
+    "hex": "#24393d",
+    "metallic": 0.1,
+    "smooth": 0.22,
+    "emission": 0.0,
+    "bump": "metal"
+  },
+  "Env_Brass": {
+    "hex": "#d8a64e",
+    "metallic": 0.88,
+    "smooth": 0.56,
+    "emission": 0.0,
+    "bump": "metal"
+  },
+  "Env_BrassDark": {
+    "hex": "#946b31",
+    "metallic": 0.82,
+    "smooth": 0.46,
+    "emission": 0.0,
+    "bump": "metal"
+  },
+  "Env_Copper": {
+    "hex": "#c8714a",
+    "metallic": 0.86,
+    "smooth": 0.52,
+    "emission": 0.0,
+    "bump": "metal"
+  },
+  "Env_Chrome": {
+    "hex": "#cfd4da",
+    "metallic": 0.92,
+    "smooth": 0.66,
+    "emission": 0.0,
+    "bump": "metal"
+  },
+  "Env_Duct": {
+    "hex": "#8c9399",
+    "metallic": 0.7,
+    "smooth": 0.42,
+    "emission": 0.0,
+    "bump": "metal"
+  },
+  "Env_LobbyBlock": {
+    "hex": "#d4fbf2",
+    "metallic": 0.0,
+    "smooth": 0.24,
+    "emission": 0.35,
+    "bump": "concrete",
+    "tex": "WallBrick.png",
+    "texMode": 2,
+    "texTile": 0.3125,
+    "crisp": false
+  },
+  "Env_Wood": {
+    "hex": "#ffffff",
+    "metallic": 0.0,
+    "smooth": 0.44,
+    "emission": 0.0,
+    "bump": "concrete",
+    "tex": "WoodPanel.png",
+    "texMode": 2,
+    "texTile": 0.4444,
+    "crisp": false
+  },
+  "Env_WoodFloor": {
+    "hex": "#f4e4d2",
+    "metallic": 0.0,
+    "smooth": 0.42,
+    "emission": 0.0,
+    "bump": "concrete",
+    "tex": "WoodPanel.png",
+    "texMode": 2,
+    "texTile": 0.4444,
+    "crisp": false
+  },
+  "Env_Carpet": {
+    "hex": "#ffffff",
+    "metallic": 0.0,
+    "smooth": 0.06,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "ArcadeCarpet.png",
+    "texMode": 2,
+    "texTile": 0.5,
+    "crisp": false
+  },
+  "Env_ConcreteWarm": {
+    "hex": "#eee2d0",
+    "metallic": 0.0,
+    "smooth": 0.36,
+    "emission": 0.0,
+    "bump": "concrete",
+    "tex": "ConcreteFloor.png",
+    "texMode": 2,
+    "texTile": 0.25,
+    "crisp": false
+  },
+  "Env_ConcreteCool": {
+    "hex": "#aebdbd",
+    "metallic": 0.0,
+    "smooth": 0.32,
+    "emission": 0.0,
+    "bump": "concrete",
+    "tex": "ConcreteFloor.png",
+    "texMode": 2,
+    "texTile": 0.25,
+    "crisp": false
+  },
+  "Env_Tread": {
+    "hex": "#d6dce2",
+    "metallic": 0.65,
+    "smooth": 0.44,
+    "emission": 0.0,
+    "bump": "grip",
+    "tex": "TreadPlate.png",
+    "texMode": 2,
+    "texTile": 1.0,
+    "crisp": false
+  },
+  "Env_Hazard": {
+    "hex": "#ffffff",
+    "metallic": 0.05,
+    "smooth": 0.4,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "HazardStripes.png",
+    "texMode": 2,
+    "texTile": 2.0,
+    "crisp": false
+  },
+  "Env_CeilTile": {
+    "hex": "#efe7d6",
+    "metallic": 0.0,
+    "smooth": 0.18,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "CeilingTile.png",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": false
+  },
+  "Env_CheckCream": {
+    "hex": "#e8dab8",
+    "metallic": 0.0,
+    "smooth": 0.48,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Env_CheckNavy": {
+    "hex": "#1f2a4c",
+    "metallic": 0.02,
+    "smooth": 0.48,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Env_PosterRaiders": {
+    "hex": "#ffffff",
+    "metallic": 0.0,
+    "smooth": 0.3,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "ArcadePoster.png",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Env_PosterBlaster": {
+    "hex": "#ffffff",
+    "metallic": 0.0,
+    "smooth": 0.3,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "PosterStarBlaster.png",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Env_PosterComet": {
+    "hex": "#ffffff",
+    "metallic": 0.0,
+    "smooth": 0.3,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "PosterCoinComet.png",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Env_PosterNibbler": {
+    "hex": "#ffffff",
+    "metallic": 0.0,
+    "smooth": 0.3,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "PosterNeonNibbler.png",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Env_Display": {
+    "hex": "#0c0f16",
+    "metallic": 0.2,
+    "smooth": 0.7,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Env_Bulb": {
+    "hex": "#ffd89c",
+    "metallic": 0.0,
+    "smooth": 0.5,
+    "emission": 2.4,
+    "bump": "none"
+  },
+  "Env_GlowWarm": {
+    "hex": "#f0a85c",
+    "metallic": 0.0,
+    "smooth": 0.4,
+    "emission": 0.9,
+    "bump": "none"
+  },
+  "Env_GlowGold": {
+    "hex": "#ffcc58",
+    "metallic": 0.0,
+    "smooth": 0.4,
+    "emission": 1.7,
+    "bump": "none"
+  },
+  "Env_Skylight": {
+    "hex": "#a9ded8",
+    "metallic": 0.0,
+    "smooth": 0.6,
+    "emission": 0.75,
+    "bump": "none"
+  },
+  "Env_NeonPink": {
+    "hex": "#ff4fa8",
+    "metallic": 0.0,
+    "smooth": 0.5,
+    "emission": 2.6,
+    "bump": "none"
+  },
+  "Env_NeonTeal": {
+    "hex": "#3cefe0",
+    "metallic": 0.0,
+    "smooth": 0.5,
+    "emission": 2.4,
+    "bump": "none"
+  },
+  "Env_NeonAmber": {
+    "hex": "#ffa636",
+    "metallic": 0.0,
+    "smooth": 0.5,
+    "emission": 2.4,
+    "bump": "none"
+  },
+  "Lobby_CabRed": {
+    "hex": "#a3202f",
+    "metallic": 0.0,
+    "smooth": 0.46,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Lobby_CabRedDk": {
+    "hex": "#5c1220",
+    "metallic": 0.0,
+    "smooth": 0.4,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Lobby_CabPink": {
+    "hex": "#d23c86",
+    "metallic": 0.0,
+    "smooth": 0.48,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Lobby_Plum": {
+    "hex": "#33183f",
+    "metallic": 0.0,
+    "smooth": 0.4,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Lobby_Teal": {
+    "hex": "#1f6f73",
+    "metallic": 0.0,
+    "smooth": 0.44,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Lobby_TealDk": {
+    "hex": "#133f47",
+    "metallic": 0.0,
+    "smooth": 0.4,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Lobby_Burgundy": {
+    "hex": "#7c1a2e",
+    "metallic": 0.0,
+    "smooth": 0.44,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Lobby_Cream": {
+    "hex": "#ead6aa",
+    "metallic": 0.0,
+    "smooth": 0.42,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Lobby_Navy": {
+    "hex": "#1b2340",
+    "metallic": 0.0,
+    "smooth": 0.4,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Lobby_Velvet": {
+    "hex": "#3a0f1e",
+    "metallic": 0.0,
+    "smooth": 0.12,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Lobby_Playfield": {
+    "hex": "#15384a",
+    "metallic": 0.0,
+    "smooth": 0.46,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Lobby_Royal": {
+    "hex": "#4b2a8f",
+    "metallic": 0.0,
+    "smooth": 0.6,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Lobby_Vinyl": {
+    "hex": "#8f1c33",
+    "metallic": 0.0,
+    "smooth": 0.56,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Lobby_Brass": {
+    "hex": "#d5a24e",
+    "metallic": 0.82,
+    "smooth": 0.52,
+    "emission": 0.0,
+    "bump": "metal"
+  },
+  "Lobby_BrassDk": {
+    "hex": "#8c6329",
+    "metallic": 0.78,
+    "smooth": 0.4,
+    "emission": 0.0,
+    "bump": "metal"
+  },
+  "Lobby_Steel": {
+    "hex": "#b4b8be",
+    "metallic": 0.86,
+    "smooth": 0.48,
+    "emission": 0.0,
+    "bump": "metal"
+  },
+  "Lobby_Chrome": {
+    "hex": "#d8dde4",
+    "metallic": 0.95,
+    "smooth": 0.72,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Lobby_Gold": {
+    "hex": "#f0bd4f",
+    "metallic": 0.92,
+    "smooth": 0.62,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Lobby_BlackGloss": {
+    "hex": "#121318",
+    "metallic": 0.0,
+    "smooth": 0.64,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Lobby_BlackMatte": {
+    "hex": "#18191e",
+    "metallic": 0.0,
+    "smooth": 0.24,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Lobby_BtnRed": {
+    "hex": "#e8333b",
+    "metallic": 0.0,
+    "smooth": 0.68,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Lobby_BtnCream": {
+    "hex": "#f4e6c2",
+    "metallic": 0.0,
+    "smooth": 0.64,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Lobby_BtnYellow": {
+    "hex": "#f5b82e",
+    "metallic": 0.0,
+    "smooth": 0.66,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Lobby_BtnTeal": {
+    "hex": "#2bb3b1",
+    "metallic": 0.0,
+    "smooth": 0.66,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Lobby_BtnPink": {
+    "hex": "#ff5aa8",
+    "metallic": 0.0,
+    "smooth": 0.66,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Lobby_BtnBlue": {
+    "hex": "#3577e6",
+    "metallic": 0.0,
+    "smooth": 0.66,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Lobby_TicketRed": {
+    "hex": "#e0483a",
+    "metallic": 0.0,
+    "smooth": 0.3,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Lobby_LitRed": {
+    "hex": "#ff3d33",
+    "metallic": 0.0,
+    "smooth": 0.5,
+    "emission": 2.2,
+    "bump": "none"
+  },
+  "Lobby_LitAmber": {
+    "hex": "#ffb245",
+    "metallic": 0.0,
+    "smooth": 0.5,
+    "emission": 2.0,
+    "bump": "none"
+  },
+  "Lobby_LitCream": {
+    "hex": "#ffe7b8",
+    "metallic": 0.0,
+    "smooth": 0.5,
+    "emission": 1.6,
+    "bump": "none"
+  },
+  "Lobby_NeonTeal": {
+    "hex": "#3ee6df",
+    "metallic": 0.0,
+    "smooth": 0.4,
+    "emission": 2.4,
+    "bump": "none"
+  },
+  "Lobby_NeonPink": {
+    "hex": "#ff4fb4",
+    "metallic": 0.0,
+    "smooth": 0.4,
+    "emission": 2.4,
+    "bump": "none"
+  },
+  "Lobby_SideArt": {
+    "hex": "#f6f1e8",
+    "metallic": 0.0,
+    "smooth": 0.4,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "CabinetArt.png",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": false
+  },
+  "Lobby_CRT_StarBlaster": {
+    "hex": "#ffffff",
+    "metallic": 0.0,
+    "smooth": 0.62,
+    "emission": 1.0,
+    "bump": "none",
+    "tex": "ArcadeScreen2.png",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Lobby_CRT_NeonNibbler": {
+    "hex": "#ffffff",
+    "metallic": 0.0,
+    "smooth": 0.62,
+    "emission": 1.0,
+    "bump": "none",
+    "tex": "ArcadeScreen.png",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Lobby_Marquee_StarBlaster": {
+    "hex": "#ffffff",
+    "metallic": 0.0,
+    "smooth": 0.5,
+    "emission": 1.1,
+    "bump": "none",
+    "tex": "PosterStarBlaster.png",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Lobby_Marquee_NeonNibbler": {
+    "hex": "#ffffff",
+    "metallic": 0.0,
+    "smooth": 0.5,
+    "emission": 1.1,
+    "bump": "none",
+    "tex": "PosterNeonNibbler.png",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Lobby_Backglass": {
+    "hex": "#ffffff",
+    "metallic": 0.0,
+    "smooth": 0.58,
+    "emission": 0.9,
+    "bump": "none",
+    "tex": "PinballBackglass.png",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Lobby_SodaFront": {
+    "hex": "#ffffff",
+    "metallic": 0.0,
+    "smooth": 0.58,
+    "emission": 0.9,
+    "bump": "none",
+    "tex": "SodaFront.png",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Lobby_CartLabel": {
+    "hex": "#ffffff",
+    "metallic": 0.0,
+    "smooth": 0.4,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "PosterCoinComet.png",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Mach_Maroon": {
+    "hex": "#771a28",
+    "metallic": 0.08,
+    "smooth": 0.56,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Mach_MaroonDark": {
+    "hex": "#4e111b",
+    "metallic": 0.08,
+    "smooth": 0.5,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Mach_Teal": {
+    "hex": "#21686b",
+    "metallic": 0.08,
+    "smooth": 0.56,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Mach_TealDark": {
+    "hex": "#153f45",
+    "metallic": 0.08,
+    "smooth": 0.5,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Mach_Cream": {
+    "hex": "#e6d0a2",
+    "metallic": 0.0,
+    "smooth": 0.5,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Mach_Brass": {
+    "hex": "#d9a648",
+    "metallic": 0.92,
+    "smooth": 0.64,
+    "emission": 0.0,
+    "bump": "metal"
+  },
+  "Mach_BrassDark": {
+    "hex": "#9c712e",
+    "metallic": 0.88,
+    "smooth": 0.52,
+    "emission": 0.0,
+    "bump": "metal"
+  },
+  "Mach_Copper": {
+    "hex": "#c8714a",
+    "metallic": 0.9,
+    "smooth": 0.6,
+    "emission": 0.0,
+    "bump": "metal"
+  },
+  "Mach_Steel": {
+    "hex": "#ccd1d6",
+    "metallic": 0.94,
+    "smooth": 0.72,
+    "emission": 0.0,
+    "bump": "metal"
+  },
+  "Mach_SteelDark": {
+    "hex": "#5d636c",
+    "metallic": 0.82,
+    "smooth": 0.5,
+    "emission": 0.0,
+    "bump": "metal"
+  },
+  "Mach_Tread": {
+    "hex": "#e2e6ea",
+    "metallic": 0.7,
+    "smooth": 0.46,
+    "emission": 0.0,
+    "bump": "grip",
+    "tex": "TreadPlate.png",
+    "texMode": 2,
+    "texTile": 0.5,
+    "crisp": false
+  },
+  "Mach_BtnRed": {
+    "hex": "#d42a32",
+    "metallic": 0.0,
+    "smooth": 0.74,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Mach_BtnYellow": {
+    "hex": "#f4c21e",
+    "metallic": 0.0,
+    "smooth": 0.74,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Mach_BtnCyan": {
+    "hex": "#22bfc0",
+    "metallic": 0.0,
+    "smooth": 0.74,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Mach_Rubber": {
+    "hex": "#1c1d22",
+    "metallic": 0.0,
+    "smooth": 0.24,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Mach_Interior": {
+    "hex": "#1e2c30",
+    "metallic": 0.1,
+    "smooth": 0.34,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Mach_Display": {
+    "hex": "#07090c",
+    "metallic": 0.3,
+    "smooth": 0.82,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Mach_GaugeFace": {
+    "hex": "#f1e6c8",
+    "metallic": 0.0,
+    "smooth": 0.5,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Mach_TokenGold": {
+    "hex": "#ffc840",
+    "metallic": 0.85,
+    "smooth": 0.74,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Mach_LampRed": {
+    "hex": "#ff4458",
+    "metallic": 0.0,
+    "smooth": 0.5,
+    "emission": 2.2,
+    "bump": "none"
+  },
+  "Mach_LampCyan": {
+    "hex": "#3ff0e4",
+    "metallic": 0.0,
+    "smooth": 0.5,
+    "emission": 2.2,
+    "bump": "none"
+  },
+  "Mach_LampPink": {
+    "hex": "#ff58b4",
+    "metallic": 0.0,
+    "smooth": 0.5,
+    "emission": 2.2,
+    "bump": "none"
+  },
+  "Mach_LampAmber": {
+    "hex": "#ffa62b",
+    "metallic": 0.0,
+    "smooth": 0.5,
+    "emission": 2.2,
+    "bump": "none"
+  },
+  "Mach_LampWarm": {
+    "hex": "#ffd894",
+    "metallic": 0.0,
+    "smooth": 0.5,
+    "emission": 1.8,
+    "bump": "none"
+  },
+  "Mach_LampGold": {
+    "hex": "#ffcf4a",
+    "metallic": 0.0,
+    "smooth": 0.5,
+    "emission": 2.0,
+    "bump": "none"
+  },
+  "Mach_MarqExchange": {
+    "hex": "#ffffff",
+    "metallic": 0.0,
+    "smooth": 0.45,
+    "emission": 1.1,
+    "bump": "none",
+    "tex": "MarqueeExchange.png",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Mach_MarqUpgrades": {
+    "hex": "#ffffff",
+    "metallic": 0.0,
+    "smooth": 0.45,
+    "emission": 1.1,
+    "bump": "none",
+    "tex": "MarqueeUpgrades.png",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Mach_KioskScreen": {
+    "hex": "#ffffff",
+    "metallic": 0.0,
+    "smooth": 0.7,
+    "emission": 1.15,
+    "bump": "none",
+    "tex": "KioskScreen.png",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Mach_Hazard": {
+    "hex": "#ffffff",
+    "metallic": 0.05,
+    "smooth": 0.42,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "HazardStripes.png",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": false
+  },
+  "Tool_Oxblood": {
+    "hex": "#6c1d22",
+    "metallic": 0.0,
+    "smooth": 0.4,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Tool_OxbloodDk": {
+    "hex": "#4a1216",
+    "metallic": 0.0,
+    "smooth": 0.34,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Tool_LeatherTeal": {
+    "hex": "#1f6e68",
+    "metallic": 0.0,
+    "smooth": 0.38,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Tool_Stitch": {
+    "hex": "#e6d3a2",
+    "metallic": 0.0,
+    "smooth": 0.22,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Tool_Skin": {
+    "hex": "#d0906c",
+    "metallic": 0.0,
+    "smooth": 0.3,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Tool_Nail": {
+    "hex": "#e8b4a0",
+    "metallic": 0.0,
+    "smooth": 0.55,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Tool_Sleeve": {
+    "hex": "#2b3954",
+    "metallic": 0.0,
+    "smooth": 0.16,
+    "emission": 0.0,
+    "bump": "concrete"
+  },
+  "Tool_Brass": {
+    "hex": "#b07d2e",
+    "metallic": 0.85,
+    "smooth": 0.56,
+    "emission": 0.0,
+    "bump": "metal"
+  },
+  "Tool_BrassDk": {
+    "hex": "#7a5420",
+    "metallic": 0.8,
+    "smooth": 0.42,
+    "emission": 0.0,
+    "bump": "metal"
+  },
+  "Tool_Copper": {
+    "hex": "#b4613a",
+    "metallic": 0.85,
+    "smooth": 0.52,
+    "emission": 0.0,
+    "bump": "metal"
+  },
+  "Tool_Steel": {
+    "hex": "#8a9199",
+    "metallic": 0.85,
+    "smooth": 0.48,
+    "emission": 0.0,
+    "bump": "metal"
+  },
+  "Tool_SteelDk": {
+    "hex": "#4e555e",
+    "metallic": 0.8,
+    "smooth": 0.4,
+    "emission": 0.0,
+    "bump": "metal"
+  },
+  "Tool_Chrome": {
+    "hex": "#d6dce2",
+    "metallic": 1.0,
+    "smooth": 0.8,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Tool_Teal": {
+    "hex": "#1c6066",
+    "metallic": 0.1,
+    "smooth": 0.52,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Tool_TealDk": {
+    "hex": "#123f46",
+    "metallic": 0.1,
+    "smooth": 0.46,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Tool_Maroon": {
+    "hex": "#7e1e2c",
+    "metallic": 0.08,
+    "smooth": 0.5,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Tool_Cream": {
+    "hex": "#e2d2ac",
+    "metallic": 0.0,
+    "smooth": 0.46,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Tool_MagRed": {
+    "hex": "#c0302a",
+    "metallic": 0.05,
+    "smooth": 0.5,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Tool_MagBlue": {
+    "hex": "#2650b4",
+    "metallic": 0.05,
+    "smooth": 0.5,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Tool_Ceramic": {
+    "hex": "#ece0c4",
+    "metallic": 0.0,
+    "smooth": 0.7,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Tool_GripRed": {
+    "hex": "#7a1e28",
+    "metallic": 0.0,
+    "smooth": 0.3,
+    "emission": 0.0,
+    "bump": "grip"
+  },
+  "Tool_Rubber": {
+    "hex": "#2c2829",
+    "metallic": 0.0,
+    "smooth": 0.28,
+    "emission": 0.0,
+    "bump": "grip"
+  },
+  "Tool_HoseRed": {
+    "hex": "#b8302a",
+    "metallic": 0.0,
+    "smooth": 0.55,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Tool_Wood": {
+    "hex": "#ffe6c8",
+    "metallic": 0.0,
+    "smooth": 0.42,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "WoodPanel.png",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": false
+  },
+  "Tool_GaugeFace": {
+    "hex": "#f0e6cc",
+    "metallic": 0.0,
+    "smooth": 0.5,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Tool_Ink": {
+    "hex": "#1c1816",
+    "metallic": 0.0,
+    "smooth": 0.3,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Tool_NeedleRed": {
+    "hex": "#c4262c",
+    "metallic": 0.0,
+    "smooth": 0.5,
+    "emission": 0.0,
+    "bump": "none",
+    "tex": "",
+    "texMode": 1,
+    "texTile": 0.3,
+    "crisp": true
+  },
+  "Tool_NeonCyan": {
+    "hex": "#45e2f2",
+    "metallic": 0.0,
+    "smooth": 0.4,
+    "emission": 2.4,
+    "bump": "none"
+  },
+  "Tool_NeonRed": {
+    "hex": "#ff4836",
+    "metallic": 0.0,
+    "smooth": 0.4,
+    "emission": 2.2,
+    "bump": "none"
+  },
+  "Tool_Coin": {
+    "hex": "#e8a420",
+    "metallic": 0.9,
+    "smooth": 0.62,
+    "emission": 0.0,
+    "bump": "none"
+  },
+  "Tool_TokenGlow": {
+    "hex": "#ffb424",
+    "metallic": 0.5,
+    "smooth": 0.6,
+    "emission": 0.55,
+    "bump": "none"
+  },
+  "Tool_SwirlGlow": {
+    "hex": "#ffbf3c",
+    "metallic": 0.0,
+    "smooth": 0.4,
+    "emission": 0.95,
+    "bump": "none"
+  }
+}

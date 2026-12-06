@@ -1,5 +1,53 @@
-<img src="assets/icon.svg" width="64" height="64" alt="">
+<p align="center"><img src="art/logo/logo.png" width="560" alt="1 Billion Tokens"></p>
 
-# One Billion Tokens
+Shrink down inside the **Coin-Pusher Colossus**, a giant glass arcade coin-pusher holding **exactly `1,000,000,000` arcade tokens** on six stepped pusher shelves. Start on the operator's Service Deck with empty pockets and bare hands. Dig the token beds while chrome pusher blocks shove coins over each ledge. Buy Shelf Gate Keys to reach richer alloys further down, restore gutter chutes, token elevators, conveyors and hovering Sweeper Bots, and clear the machine all the way to the glowing PAYOUT slot.
 
-Created in [T3 Code](https://t3.codes).
+**Website:** [nearbycoder.github.io/one-billion-tokens](https://nearbycoder.github.io/one-billion-tokens/)
+
+Free and open source for **macOS, Windows, Linux, iOS (iPhone & iPad), and WebGL (GitHub Pages)** — with full **Keyboard + Mouse**, **Xbox Controller**, and **Touch** support that switches on-screen guides live!
+
+## Controls
+
+Plug in an Xbox controller, type on a keyboard, or tap a touchscreen at any moment — every prompt and menu switches glyphs automatically.
+
+| Action | Keyboard & Mouse | Xbox Controller | iOS / Touch |
+| --- | --- | --- | --- |
+| Walk, Jump, Sprint | W A S D, Space, Shift | Left Stick, A, Push Full / L3 | Floating Left Stick, Jump |
+| Scoop / Pull / Place Hopper | Left Click | RT | Primary Action Button |
+| Special (Perfect Grip / Jackhammer / Tesla / Vortex) | Right Click | LT | Lightning Button |
+| Bank Tokens / Interact / Cargo Lift | E | X | Interact Button |
+| Switch Tools (1–5) | 1–5 or Mouse Wheel | LB / RB | Tap Tool Hotbar |
+| Proficiency Skill Tree (7 Branches, 105 Nodes) | Q | D-Pad Up | Tap Proficiencies Badge |
+| Upgrades Shop | Tab | Y | Tap Upgrades Badge |
+| Vault Stats, Achievements & Relics | I | D-Pad Right | Tap Stats Badge |
+| Pause & Settings (Audio & Graphics) | Esc | Menu | Tap Pause |
+
+## Build & Modify
+
+Requires **Unity 6000.3.29f1** and **Blender 5.3.0** (for editing 3D models).
+
+```sh
+# Rebuild all Blender 3D models
+for f in token cabinet cabinet_heroes machines lobby_props tools relics; do
+  blender -b --factory-startup -P art/blender/${f}.py
+done
+
+# Re-settle the token pile layout (offline coin-drop simulation, ~45 s)
+uv run --with numpy --with scipy --with pillow python art/pile/deposit.py --domain 64
+
+# Rebuild procedural textures, button glyphs, and arcade audio/music
+uv run --with pillow --with numpy python art/textures/surfaces.py
+uv run --with pillow --with numpy --with resvg-py python art/textures/arcade_wall.py
+uv run --with pillow --with resvg-py python art/ui/buttons.py
+uv run --with numpy --with soundfile python art/audio/synth.py
+
+# Rebuild Unity scene + macOS build (also supports Windows, Linux, Web, Ios)
+/Applications/Unity/Hub/Editor/6000.3.29f1/Unity.app/Contents/MacOS/Unity \
+  -batchmode -quit -projectPath game -executeMethod OBT.EditorTools.Builder.CliMac
+```
+
+See [docs/DESIGN.md](docs/DESIGN.md) for architecture details and automated bot / smoke testing commands.
+
+## License
+
+Code is MIT licensed ([LICENSE](LICENSE)). Fonts (`Lilita One`, `Nunito`, `Londrina Solid`, `Cabin`) are under the Open Font License and icons are Phosphor (MIT); license texts live in `docs/licenses/`.
