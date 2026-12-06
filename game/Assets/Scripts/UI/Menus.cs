@@ -886,6 +886,8 @@ namespace OBT
                 Slide("Music", 0f, 1f, 0.05f, () => Settings.MusicVol, x => Settings.MusicVol = x, Pct);
                 Slide("Menus & Chimes", 0f, 1f, 0.05f, () => Settings.UiVol, x => Settings.UiVol = x, Pct);
                 Slide("Arcade Ambience", 0f, 1f, 0.05f, () => Settings.AmbVol, x => Settings.AmbVol = x, Pct);
+                Slide("Colossus Voice", 0f, 1f, 0.05f, () => Settings.VoiceVol, x => Settings.VoiceVol = x, Pct);
+                Toggle("Subtitles", () => Settings.Subtitles, x => Settings.Subtitles = x);
                 w.B("Play Test Sound", () => Sfx.Play("perfect", 0.9f), "ghost small", "coins");
             }
             else if (setTab == 1)

@@ -20,13 +20,19 @@ Shrink down inside the **Coin-Pusher Colossus**, a giant glass arcade coin-pushe
 - `game/Assets/Scripts/Dev/`
   - `Bot.cs`: Automated Fun-Gauging Playtest Bot that plays all 1,000,000,000 tokens through the real `In.*` layer and scores pacing, cadence, flow, progression, and navigation fluidity.
   - `Smoke.cs`, `Shot.cs`: Batch-mode visual verification & GPU frame-time capture suite.
+  - `Film.cs`: The trailer camera (`-batchmode -obt-film <dir> <shots.json>`). Sets the machine up (`early`, `late` or `full`: every upgrade and proficiency, shelves dug to a pushed bed), then plays each shot: a free camera or the first-person player on Catmull-Rom keys, scripted fire/alt spans, and events (bonus-wheel spin, menu open, payout fountain, gate unlock). Each frame renders into a 4K target, is averaged to 1080p (with the HUD composited when the shot wants it) and piped to ffmpeg; every sound the game plays is logged beside it for the editor. Tool shots restore the untouched pile first, because maxed tools strip a shelf in seconds.
+- `game/Assets/Scripts/Audio/`
+  - `Sfx.cs`: Pooled one-shots with variants (`clink_1..5`), loop handles for the magnet and vortex, the ambience bed and the four crossfading music tracks (title, early shelves, deep shelves, payout), ducked while the Colossus talks.
+  - `Vo.cs`: The Colossus' voice: a short queue of lines on one source, a gap between lines, subtitle events, music ducking, and on-demand clip loading for WebGL.
+- `game/Assets/Scripts/Core/Story.cs`: When the Colossus speaks: the opening, firsts (scoop, deposit, purchase), each tool, each shelf gate, relics, jackpots, achievements, a full bag, half the tokens gone, and the payout. One-time lines persist in the save. See `docs/STORY.md`.
 - `art/`
   - `art/blender/*.py`: Procedural Blender 5.3 scripts generating every FBX model with vertex-baked AO (`R`), edge wear (`G`), and variation (`B`).
   - `art/textures/surfaces.py`: Embossed arcade token relief/normal maps & tileable detail normal maps.
   - `art/textures/arcade_wall.py`: The Service Deck's black-light arcade mural (`ArcadeWall.png`, one image per 8 m of wall, rows keyed to the deck kit's heights).
   - `art/ui/buttons.py`: Inline Xbox Controller, Keyboard, Mouse & Touch sprite glyph atlas.
-  - `art/audio/synth.py`: Original synthesized metallic token SFX & 4 loopable retro-arcade synthwave-funk music tracks.
-- `site/`: The promo website, deployed to GitHub Pages by `.github/workflows/pages.yml` on every push to `main` that touches it. Screenshots in `site/img/shots/` come from the smoke run (`-obt-shot 1920x1080`) and the look harness below.
+  - `art/audio/manifest.py`, `art/audio/eleven.py`: Every sound in the game as an ElevenLabs request (sound effects, four vocal and instrumental music tracks, 29 Colossus lines, the trailer's voice-over, hits and score), and the generator that fetches them (cached by request hash), trims, loops on the beat, levels to loudness targets and writes them into `Resources/Audio`.
+  - `art/trailer/`: Shot lists for `Film.cs` and `edit.py`, which cuts the 90-second trailer to the score: the mix (score ducked under the voices, the game's own sounds replayed from the capture logs), word cards, the logo end card, captions and the poster.
+- `site/`: The promo website, deployed to GitHub Pages by `.github/workflows/pages.yml` on every push to `main` that touches it and on every published release. The deploy adds the latest release's `web.zip` (the WebGL build, served at `/play/`) and `trailer.mp4`, which are too big to keep in git. Screenshots in `site/img/shots/` come from the smoke run (`-obt-shot 1920x1080`) and the look harness below.
 
 ## Self-Testing & Verification
 With `GAME="Builds/OneBillionTokens.app/Contents/MacOS/One Billion Tokens"`:

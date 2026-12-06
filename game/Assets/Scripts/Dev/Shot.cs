@@ -30,6 +30,14 @@ namespace OBT
             if (uiRt) { uiRt.Release(); uiRt = null; }
         }
 
+        /// Draws the UI Toolkit layer (UiOn) over `dst`.
+        public static void Composite(RenderTexture dst)
+        {
+            if (!uiRt) return;
+            if (!overMat) overMat = new Material(Shader.Find("Hidden/OBT/Over"));
+            Graphics.Blit(uiRt, dst, overMat);
+        }
+
         public static string Take(string path, int w = 1600, int h = 900, int warm = 4)
         {
             var cam = Camera.main;

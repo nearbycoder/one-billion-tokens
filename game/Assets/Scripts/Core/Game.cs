@@ -74,6 +74,7 @@ namespace OBT
         public static event Action<Achievement> Unlocked;
         public static event Action Changed;
         public static event Action<string, float> PopText; // center arcade callout e.g. "PERFECT GRIP +25!"
+        public static event Action<bool> Started; // a run began (true = continued from a save)
 
         public StatSheet St => S.stats;
 
@@ -91,6 +92,7 @@ namespace OBT
             S = new GameState();
             S.Recalc();
             Settings.ApplyAll();
+            gameObject.AddComponent<Story>();
         }
 
         public static void Notify(string icon, string title, string desc) => Toast?.Invoke(icon, title, desc);
@@ -186,6 +188,7 @@ namespace OBT
                 Big("1 BILLION TOKENS CLEARED!", $"You emptied the entire Coin-Pusher Colossus in {Num.Time(S.played, true)}!");
                 Sfx.Play("mastery", 1f);
                 Sfx.Music = "end";
+                Story.Payout();
                 Save();
                 if (!In.Bot) Ui.I?.Open("victory");
             }
@@ -210,8 +213,9 @@ namespace OBT
             pumpTimer = 0f;
             cleared = false;
             taskIdx = 0;
+            bool resumed = loadSave && HasSave;
 
-            if (loadSave && HasSave)
+            if (resumed)
             {
                 Load();
             }
@@ -229,6 +233,7 @@ namespace OBT
             if (Player.I) { Player.I.yaw = 0f; Player.I.pitch = 10f; }
             Ui.I?.Open(null);
             Dirty();
+            Started?.Invoke(resumed);
         }
 
         void Update() { long pt = Perf.T; Tick(); Perf.Add(Perf.K.Game, pt); }

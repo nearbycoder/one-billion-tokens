@@ -217,6 +217,17 @@
 .banner-t { font-size: 40px; color: #ffda57; }
 .banner-s { font-size: 19px; color: #6beaff; margin-top: 3px; }
 
+/* Colossus subtitles */
+.subs { position: absolute; left: 0; right: 0; bottom: 15%; align-items: center; }
+.subs-box {
+    max-width: 860px; margin: 0 24px; align-items: center;
+    background-color: rgba(8, 10, 22, 0.8);
+    border-radius: 10px; border-bottom-width: 2px; border-color: #ff5ec4;
+    padding: 7px 20px 9px 20px;
+}
+.subs-who { font-size: 13px; color: #ff8fd8; letter-spacing: 3px; }
+.subs-txt { font-size: 21px; color: #f7f2e6; white-space: normal; -unity-text-align: middle-center; margin-top: 2px; }
+
 /* ============================ MENUS & OVERLAYS ============================ */
 .veil {
     background-color: rgba(6, 8, 13, 0.74);

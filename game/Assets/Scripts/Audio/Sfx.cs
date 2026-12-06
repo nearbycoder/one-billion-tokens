@@ -48,6 +48,7 @@ namespace OBT
             musicNow = MakeSource(true);
             musicPrev = MakeSource(true);
             ambLoop = Loop("amb", true);
+            gameObject.AddComponent<Vo>();
             if (Application.platform == RuntimePlatform.WebGLPlayer) Resources.LoadAll<AudioClip>("Audio");
         }
 
@@ -77,6 +78,7 @@ namespace OBT
 
         public static void Play(string name, float volume = 1f, float vary = 0.05f, float pitch = 1f, bool ui = false)
         {
+            if (Film.On) Film.Heard(name, volume, pitch);
             if (!I || In.Bot) return;
             var c = Get(name);
             if (c.Length == 0) return;
@@ -132,8 +134,9 @@ namespace OBT
                 else musicNow.Stop();
             }
 
-            float targetVol = Settings.EffectiveMusic;
-            musicNow.volume = Mathf.MoveTowards(musicNow.volume, targetVol, dt * 0.55f);
+            // The music steps back while the Colossus talks
+            float targetVol = Settings.EffectiveMusic * (1f - 0.55f * Vo.Duck);
+            musicNow.volume = Mathf.MoveTowards(musicNow.volume, targetVol, dt * (musicNow.volume > targetVol ? 1.5f : 0.55f));
             musicPrev.volume = Mathf.MoveTowards(musicPrev.volume, 0f, dt * 0.75f);
             if (musicPrev.volume <= 0.001f && musicPrev.isPlaying)
             {

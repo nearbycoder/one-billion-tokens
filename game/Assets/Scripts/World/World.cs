@@ -98,6 +98,8 @@ namespace OBT
                     podBeacons.Add(MakeBeacon($"PodBeacon_{i}", new Color(1.0f, 0.34f, 0.88f), 0.28f));
         }
 
+        public void KickWheel() => wheelSpin = 4.5f;
+
         public void NotifyFloorReached(int floor)
         {
             if (floor <= deepestFloor || floor >= VaultLayout.Levels) return;
@@ -187,6 +189,7 @@ namespace OBT
             {
                 int s = open - 1;
                 Sfx.Play("floor", 0.9f);
+                Story.Gate(s);
                 Game.Big($"GATE OPEN · {VaultLayout.LevelCode[s]}", $"{VaultLayout.LevelName[s]} is open. Tokens down there are worth x{VaultLayout.TierValue[s]}!");
             }
         }
@@ -311,7 +314,9 @@ namespace OBT
             // The bonus wheel coasts, and kicks into a fast spin whenever a jackpot token reaches the bag
             if (FlyTokens.ArrivedJackpot > 0) wheelSpin = 4.5f;
             wheelSpin = Mathf.MoveTowards(wheelSpin, 0.35f, dt * 0.6f);
-            if (wheelDisc) wheelDisc.Rotate(0f, 0f, wheelSpin * Mathf.Rad2Deg * dt, Space.Self);
+            // About the world axis the wheel faces: the FBX import turns the disc's own Z axis upright, and spinning
+            // about it turned the wheel like a revolving door, showing its navy back half the time.
+            if (wheelDisc) wheelDisc.Rotate(Vector3.forward, wheelSpin * Mathf.Rad2Deg * dt, Space.World);
             for (int i = 0; i < spinners.Count; i++)
                 if (spinners[i]) spinners[i].Rotate(0f, (i % 2 == 0 ? 40f : -55f) * dt, 0f, Space.Self);
             // A steady trickle of tokens pours from the drop chute onto the Coin Drop Shelf
@@ -572,6 +577,7 @@ namespace OBT
                         g.S.Recalc();
                         ro.SetActive(false);
                         Sfx.Play("relic", 0.9f);
+                        Story.Relic();
                         Vfx.I?.Burst(ro.transform.position, new Color(1f, 0.84f, 0.28f), 24);
                         Game.Notify("trophy", "Relic Uncovered: " + def.name, def.lore);
                         Game.Dirty();
@@ -596,6 +602,7 @@ namespace OBT
                     else g.AddBoost("speed", "TURBO EXCAVATION!", "lightning", 2.1f, 1.15f);
                     g.S.points += 2;
                     Sfx.Play("mastery", 0.85f);
+                    Story.Capsule();
                     Vfx.I?.Burst(capturedPod.transform.position, new Color(1f, 0.35f, 0.9f), 32);
                     Game.Callout("JACKPOT CAPSULE! +2 PROFICIENCY PTS!", 1.6f);
                     Game.Dirty();

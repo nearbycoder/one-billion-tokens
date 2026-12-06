@@ -3,42 +3,110 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-  <title>1 Billion Tokens</title>
+  <meta name="theme-color" content="#0b0a1a">
+  <title>Play 1 Billion Tokens</title>
+  <meta name="description" content="Play 1 Billion Tokens free in your browser: a first-person coin-pusher incremental inside a machine holding exactly one billion tokens.">
+  <link rel="icon" type="image/png" href="TemplateData/icon.png">
   <style>
-    html, body { margin:0; padding:0; width:100%; height:100%; overflow:hidden; background:#0b0f1c; font-family:system-ui,sans-serif; color:#f3eee0; }
-    #unity-canvas { width:100%; height:100%; display:block; background:#0b0f1c; }
-    #loader { position:fixed; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; background:#0b0f1c; z-index:10; transition:opacity .35s; }
-    #loader h1 { font-size:32px; color:#ffca3a; margin:0 0 12px; letter-spacing:1px; }
-    .bar { width:320px; max-width:80vw; height:12px; border-radius:6px; background:#19213a; overflow:hidden; border:1px solid rgba(255,202,58,.4); }
-    .fill { height:100%; width:0%; background:linear-gradient(90deg,#ffca3a,#3ce2ff); transition:width .1s; }
-    #pct { margin-top:8px; color:#9eb2cf; font-size:14px; }
+    @font-face { font-family: 'Londrina Solid'; src: url('TemplateData/LondrinaSolid.woff2') format('woff2'); font-weight: 400 900; font-display: swap; }
+    @font-face { font-family: 'Cabin'; src: url('TemplateData/Cabin.woff2') format('woff2'); font-weight: 400 700; font-display: swap; }
+    :root { --bg: #0b0a1a; --gold: #ffca3a; --gold-2: #e59c15; --cyan: #2ee6ff; --pink: #ff3fb8; --text: #f4efe2; --muted: #a9a3c8; }
+    html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: var(--bg); color: var(--text);
+      font-family: 'Cabin', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+    #unity-canvas { position: fixed; inset: 0; width: 100%; height: 100%; display: block; background: var(--bg); outline: none; }
+
+    #loader { position: fixed; inset: 0; z-index: 10; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: 24px; text-align: center; transition: opacity .45s ease; isolation: isolate; }
+    #loader::before { content: ""; position: absolute; inset: -20px; z-index: -2; background: url('TemplateData/bg.jpg') center 60% / cover; filter: saturate(1.1); }
+    #loader::after { content: ""; position: absolute; inset: 0; z-index: -1;
+      background: radial-gradient(ellipse 60% 50% at 50% 45%, rgba(11,10,26,.45), rgba(11,10,26,.88) 100%); }
+    #loader.done { opacity: 0; pointer-events: none; }
+
+    .back { position: absolute; top: 18px; left: 20px; color: var(--text); opacity: .8; text-decoration: none; font-weight: 700; font-size: 15px; }
+    .back:hover { opacity: 1; color: var(--gold); }
+    .logo { width: min(460px, 82vw); height: auto; filter: drop-shadow(0 14px 30px rgba(0,0,0,.7)); }
+
+    .bar { position: relative; width: min(440px, 80vw); height: 16px; margin-top: 26px; border-radius: 999px; overflow: hidden;
+      background: rgba(7,6,16,.85); border: 1.5px solid rgba(255,202,58,.45); box-shadow: 0 0 0 4px rgba(7,6,16,.35), 0 10px 28px rgba(0,0,0,.5); }
+    .fill { height: 100%; width: 0%; border-radius: 999px; background: linear-gradient(90deg, var(--gold) 0%, var(--pink) 60%, var(--cyan) 100%);
+      background-size: 440px 100%; box-shadow: 0 0 14px rgba(255,63,184,.55); transition: width .15s linear; }
+    .row { display: flex; justify-content: space-between; width: min(440px, 80vw); margin-top: 10px; font-size: 14px; color: var(--muted); }
+    #pct { font-family: 'Londrina Solid', sans-serif; font-weight: 900; font-size: 18px; color: var(--gold); font-variant-numeric: tabular-nums; }
+    #quip { min-height: 1.4em; transition: opacity .25s; }
+    .hint { margin-top: 30px; font-size: 14px; color: var(--muted); max-width: 520px; line-height: 1.55; }
+    .hint kbd { font-family: inherit; font-weight: 700; color: var(--text); padding: 1px 7px; border-radius: 6px; border: 1px solid rgba(169,163,200,.4); background: rgba(20,15,43,.8); }
+    #mobile { display: none; margin-top: 14px; color: var(--pink); font-weight: 700; font-size: 14px; }
+
+    #error { display: none; max-width: 520px; margin-top: 26px; padding: 18px 22px; border-radius: 14px; text-align: left;
+      background: rgba(20,15,43,.92); border: 1.5px solid rgba(255,63,184,.5); }
+    #error h2 { margin: 0 0 6px; font-family: 'Londrina Solid', sans-serif; font-weight: 900; color: var(--pink); font-size: 24px; }
+    #error p { margin: 0; color: #d9d3ec; line-height: 1.55; }
+    #error a { color: var(--cyan); }
+    @media (prefers-reduced-motion: reduce) { .fill, #loader, #quip { transition: none; } }
   </style>
 </head>
 <body>
-  <div id="loader">
-    <h1>1 BILLION TOKENS</h1>
-    <div class="bar"><div class="fill" id="fill"></div></div>
-    <div id="pct">Loading Megavault... 0%</div>
-  </div>
   <canvas id="unity-canvas" tabindex="-1"></canvas>
+  <div id="loader" role="status" aria-live="polite">
+    <a class="back" href="../">&larr; Back to the site</a>
+    <img class="logo" src="TemplateData/logo.webp" alt="1 Billion Tokens" width="720" height="387">
+    <div class="bar" aria-hidden="true"><div class="fill" id="fill"></div></div>
+    <div class="row"><span id="quip">Inserting token&hellip;</span><span id="pct">0%</span></div>
+    <p class="hint">Mouse and keyboard or a gamepad. Click the game to look around; <kbd>Esc</kbd> frees the mouse.<br>Progress saves in this browser.</p>
+    <p id="mobile">Phones and tablets work, but a desktop browser plays best.</p>
+    <div id="error" role="alert"><h2>The Colossus won't start</h2><p id="errmsg"></p></div>
+  </div>
   <script src="Build/{{{ LOADER_FILENAME }}}"></script>
   <script>
-    createUnityInstance(document.querySelector("#unity-canvas"), {
-      dataUrl: "Build/{{{ DATA_FILENAME }}}",
-      frameworkUrl: "Build/{{{ FRAMEWORK_FILENAME }}}",
-      codeUrl: "Build/{{{ CODE_FILENAME }}}",
-      streamingAssetsUrl: "StreamingAssets",
-      companyName: "{{{ COMPANY_NAME }}}",
-      productName: "{{{ PRODUCT_NAME }}}",
-      productVersion: "{{{ PRODUCT_VERSION }}}",
-    }, function(p) {
-      document.getElementById("fill").style.width = (p * 100) + "%";
-      document.getElementById("pct").textContent = "Loading Megavault... " + Math.round(p * 100) + "%";
-    }).then(function() {
-      var l = document.getElementById("loader");
-      l.style.opacity = "0";
-      setTimeout(function() { l.remove(); }, 380);
-    }).catch(function(msg) { alert(msg); });
+    (function () {
+      var loader = document.getElementById('loader'), fill = document.getElementById('fill'),
+          pct = document.getElementById('pct'), quip = document.getElementById('quip');
+      var quips = ['Inserting token…', 'Warming up the pushers…', 'Counting to one billion…', 'Polishing the PAYOUT sign…',
+                   'Oiling the bonus wheel…', 'Waking the Colossus…', 'Stacking the shelves…'];
+      var qi = 0, qt = setInterval(function () {
+        qi = (qi + 1) % quips.length;
+        quip.style.opacity = 0;
+        setTimeout(function () { quip.textContent = quips[qi]; quip.style.opacity = 1; }, 250);
+      }, 2400);
+
+      function fail(msg) {
+        clearInterval(qt);
+        document.querySelector('.bar').style.display = 'none';
+        document.querySelector('.row').style.display = 'none';
+        document.getElementById('errmsg').innerHTML = msg;
+        document.getElementById('error').style.display = 'block';
+      }
+
+      if (matchMedia('(pointer: coarse)').matches) document.getElementById('mobile').style.display = 'block';
+      var probe = document.createElement('canvas');
+      if (!probe.getContext('webgl2')) {
+        fail('This browser has no WebGL 2, which the game needs. Try a current Chrome, Edge, Firefox or Safari, or turn on hardware acceleration.');
+        return;
+      }
+
+      createUnityInstance(document.getElementById('unity-canvas'), {
+        dataUrl: "Build/{{{ DATA_FILENAME }}}",
+        frameworkUrl: "Build/{{{ FRAMEWORK_FILENAME }}}",
+        codeUrl: "Build/{{{ CODE_FILENAME }}}",
+        streamingAssetsUrl: "StreamingAssets",
+        companyName: "{{{ COMPANY_NAME }}}",
+        productName: "{{{ PRODUCT_NAME }}}",
+        productVersion: "{{{ PRODUCT_VERSION }}}",
+        // Retina screens at full density cost a lot of fill rate for little gain
+        devicePixelRatio: Math.min(window.devicePixelRatio || 1, 1.5)
+      }, function (p) {
+        var v = Math.round(p * 100);
+        fill.style.width = v + '%';
+        pct.textContent = v + '%';
+      }).then(function () {
+        clearInterval(qt);
+        loader.classList.add('done');
+        setTimeout(function () { loader.remove(); }, 500);
+        document.getElementById('unity-canvas').focus();
+      }).catch(function (msg) {
+        fail(String(msg).replace(/[<>&]/g, '') + '<br><br>Reload to try again, or grab the source on <a href="https://github.com/nearbycoder/one-billion-tokens">GitHub</a>.');
+      });
+    })();
   </script>
 </body>
 </html>

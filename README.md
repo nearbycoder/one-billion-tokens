@@ -2,7 +2,9 @@
 
 Shrink down inside the **Coin-Pusher Colossus**, a giant glass arcade coin-pusher holding **exactly `1,000,000,000` arcade tokens** on six stepped pusher shelves. Start on the operator's Service Deck with empty pockets and bare hands. Dig the token beds while chrome pusher blocks shove coins over each ledge. Buy Shelf Gate Keys to reach richer alloys further down, restore gutter chutes, token elevators, conveyors and hovering Sweeper Bots, and clear the machine all the way to the glowing PAYOUT slot.
 
-**Website:** [nearbycoder.github.io/one-billion-tokens](https://nearbycoder.github.io/one-billion-tokens/)
+**Play it free in your browser:** [nearbycoder.github.io/one-billion-tokens/play](https://nearbycoder.github.io/one-billion-tokens/play/) · **Watch the trailer:** [nearbycoder.github.io/one-billion-tokens](https://nearbycoder.github.io/one-billion-tokens/#trailer)
+
+The machine talks. The Colossus is a voiced character who gloats, bargains and finally begs as you dig toward its PAYOUT slot; see [docs/STORY.md](docs/STORY.md).
 
 Free and open source for **macOS, Windows, Linux, iOS (iPhone & iPad), and WebGL (GitHub Pages)** — with full **Keyboard + Mouse**, **Xbox Controller**, and **Touch** support that switches on-screen guides live!
 
@@ -35,11 +37,15 @@ done
 # Re-settle the token pile layout (offline coin-drop simulation, ~45 s)
 uv run --with numpy --with scipy --with pillow python art/pile/deposit.py --domain 64
 
-# Rebuild procedural textures, button glyphs, and arcade audio/music
+# Rebuild procedural textures and button glyphs
 uv run --with pillow --with numpy python art/textures/surfaces.py
 uv run --with pillow --with numpy --with resvg-py python art/textures/arcade_wall.py
 uv run --with pillow --with resvg-py python art/ui/buttons.py
-uv run --with numpy --with soundfile python art/audio/synth.py
+
+# Regenerate the sound effects, music and voices with ElevenLabs (needs an API key; see docs/STORY.md,
+# which also covers filming and cutting the trailer)
+ELEVENLABS_API_KEY=... uv run --with numpy --with scipy --with soundfile --with pyloudnorm --with librosa \
+  python art/audio/eleven.py sfx music vo
 
 # Rebuild Unity scene + macOS build (also supports Windows, Linux, Web, Ios)
 /Applications/Unity/Hub/Editor/6000.3.29f1/Unity.app/Contents/MacOS/Unity \
@@ -50,4 +56,4 @@ See [docs/DESIGN.md](docs/DESIGN.md) for architecture details and automated bot 
 
 ## License
 
-Code is MIT licensed ([LICENSE](LICENSE)). Fonts (`Lilita One`, `Nunito`, `Londrina Solid`, `Cabin`) are under the Open Font License and icons are Phosphor (MIT); license texts live in `docs/licenses/`.
+Code is MIT licensed ([LICENSE](LICENSE)). The music, voices and sound effects were made with [ElevenLabs](https://elevenlabs.io). Fonts (`Lilita One`, `Nunito`, `Londrina Solid`, `Cabin`) are under the Open Font License and icons are Phosphor (MIT); license texts live in `docs/licenses/`.

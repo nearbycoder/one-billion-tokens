@@ -1,17 +1,21 @@
-name: Build Releases & GitHub Pages
+name: Build the browser version
 
+# Builds the WebGL player in CI and attaches it to a release as web.zip, which the Website workflow serves at
+# /play/. Needs the UNITY_LICENSE, UNITY_EMAIL and UNITY_PASSWORD secrets (game-ci activation); without them,
+# build locally (Builder.Web), zip Builds/Web and upload it to the release with `gh release upload`.
 on:
-  push:
-    tags: ["v*"]
   workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag to attach web.zip to (for example v0.1.0)
+        required: true
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
+  actions: write
 
 jobs:
-  build-webgl-and-pages:
+  webgl:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -25,20 +29,11 @@ jobs:
           UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
           UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
           UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
-      - name: Assemble GitHub Pages Artifact
+      - name: Attach web.zip to the release and redeploy the site
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
         run: |
-          mkdir -p site/play
-          cp -R Builds/Web/* site/play/
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: site
-
-  deploy-pages:
-    needs: build-webgl-and-pages
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
+          (cd Builds/Web && zip -qr ../../web.zip .)
+          gh release upload "$TAG" web.zip --clobber --repo "$GITHUB_REPOSITORY"
+          gh workflow run pages.yml --repo "$GITHUB_REPOSITORY"

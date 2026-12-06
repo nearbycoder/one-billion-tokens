@@ -16,12 +16,15 @@ namespace OBT
         public static float MusicVol  { get => GetF("s_music",  0.65f); set => SetF("s_music",  Mathf.Clamp01(value)); }
         public static float UiVol     { get => GetF("s_ui",     0.85f); set => SetF("s_ui",     Mathf.Clamp01(value)); }
         public static float AmbVol    { get => GetF("s_amb",    0.55f); set => SetF("s_amb",    Mathf.Clamp01(value)); }
+        public static float VoiceVol  { get => GetF("s_voice",  0.90f); set => SetF("s_voice",  Mathf.Clamp01(value)); }
+        public static bool  Subtitles { get => GetB("s_subs",   true);  set => SetB("s_subs", value); }
         public static bool  Muted     { get => GetB("s_mute",   false); set { SetB("s_mute", value); ApplyAudio(); } }
 
         public static float EffectiveSfx   => Muted ? 0f : MasterVol * SfxVol;
         public static float EffectiveMusic => Muted ? 0f : MasterVol * MusicVol;
         public static float EffectiveUi    => Muted ? 0f : MasterVol * UiVol;
         public static float EffectiveAmb   => Muted ? 0f : MasterVol * AmbVol;
+        public static float EffectiveVoice => Muted ? 0f : MasterVol * VoiceVol;
 
         // ---- Graphics Management ----
         // 0 = Auto, 1 = Low, 2 = Medium, 3 = High, 4 = Ultra

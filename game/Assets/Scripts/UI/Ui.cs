@@ -43,6 +43,7 @@ namespace OBT
 
             BuildHud();
             BuildMenus();
+            BuildSubtitles();
 
             Game.Changed += () => { hudDirty = true; screenDirty = true; };
             Game.Toast += ShowToast;
@@ -176,6 +177,30 @@ namespace OBT
             bannerTitle = bannerBox.L("", "banner-t h");
             bannerSub = bannerBox.L("", "banner-s");
             bannerBox.Show(false);
+        }
+
+        // ---- Subtitles for the Colossus' lines: on top of everything, menus and the victory screen included ----
+        VisualElement subBox;
+        Label subWho, subTxt;
+
+        void BuildSubtitles()
+        {
+            var wrap = root.E("subs");
+            subBox = wrap.E("subs-box");
+            subWho = subBox.L("", "subs-who h");
+            subTxt = subBox.L("", "subs-txt");
+            subBox.Show(false);
+            Vo.Line += ShowLine;
+        }
+
+        void ShowLine(string speaker, string text, float secs)
+        {
+            if (subBox == null) return;
+            bool on = speaker != null && Settings.Subtitles && !HudHidden && !In.Bot;
+            subBox.Show(on);
+            if (!on) return;
+            subWho.Set(speaker.ToUpperInvariant());
+            subTxt.Set(text);
         }
 
         void ShowToast(string icon, string title, string desc)

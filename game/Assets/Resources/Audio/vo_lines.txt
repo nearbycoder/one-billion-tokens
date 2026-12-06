@@ -1,0 +1,29 @@
+intro_1|colossus|Well, well, WELL! A customer! ...A very, very small customer.
+intro_2|colossus|Welcome inside the Coin-Pusher Colossus! One billion tokens. Six shelves. And ONE payout slot.
+intro_3|colossus|Nobody's cleared me since 1984. Go on, kid. Grab a handful.
+welcome_back|colossus|Back for more? The tokens missed you. I didn't.
+first_scoop|colossus|Ooh, a whole handful! Only nine hundred and ninety-nine million to go.
+first_bank|colossus|Your first deposit! Look at that counter go... down. Slightly.
+first_upgrade|colossus|Shopping already? I LOVE a big spender.
+shovel|colossus|A shovel?! In MY machine? That's just rude.
+gate_2|colossus|Shelf two, the Pachinko Pins. Beginner's luck, kid. Enjoy it while it lasts.
+gate_3|colossus|The Spinner Shelf? Hey, those coins are worth double. Don't get any ideas.
+gate_4|colossus|The Pin Run. Okay. Nobody's been down there since some guy wrote AAA on my trophy in 1987.
+gate_5|colossus|Bumper Alley. Listen... what if we call it a draw? I'll throw in a plush. A BIG one.
+gate_6|colossus|The Payout Trough! Those are my HOLO coins! My shiny, beautiful... turn back. Please.
+magnet|colossus|A magnet. Of course. Why dig like an honest person?
+bots|colossus|Robots? You hired ROBOTS? To rob a ROBOT?!
+hopper|colossus|Portable hoppers. Very clever. I hate it.
+vortex|colossus|Is that a TORNADO CANNON?! That is NOT in the rules! ...There are no rules. But STILL!
+relic_1|colossus|Hey! That's from my lost and found!
+relic_2|colossus|Put that back, that's vintage!
+relic_3|colossus|I've been looking for that since 1984.
+jackpot_1|colossus|A jackpot capsule. Fine. FINE. Fever time.
+jackpot_2|colossus|Ugh. Somebody always finds those.
+achieve_1|colossus|Achievement unlocked. I'm contractually obligated to say congratulations.
+achieve_2|colossus|Okay. That was... kind of impressive.
+bag_full|colossus|Pockets full? The Token Exchange is back on the Service Deck. No rush. Take forever.
+half|colossus|Half a billion. HALF! I'm feeling... lighter. I don't like it.
+payout_1|colossus|No. No, no, no... You actually did it.
+payout_2|colossus|Payout! PAYOUT! Forty years! Forty YEARS I waited to say it! JACKPOT!
+payout_3|colossus|Thanks for playing the Coin-Pusher Colossus, kid. Insert token to play again.

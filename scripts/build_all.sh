@@ -15,7 +15,11 @@ case "$cmd" in
     uv run --with numpy --with scipy --with pillow python "$ROOT/art/pile/deposit.py" --domain 64
     uv run --with pillow --with numpy python "$ROOT/art/textures/surfaces.py"
     uv run --with pillow --with resvg-py python "$ROOT/art/ui/buttons.py"
-    uv run --with numpy --with soundfile python "$ROOT/art/audio/synth.py"
+    if [ -n "${ELEVENLABS_API_KEY:-}${ELEVENLABS_API_KEY_FILE:-}" ]; then
+      uv run --with numpy --with scipy --with soundfile --with pyloudnorm --with librosa python "$ROOT/art/audio/eleven.py" sfx music vo
+    else
+      echo "    (skipping audio: set ELEVENLABS_API_KEY to regenerate it with ElevenLabs)"
+    fi
     ;;
   scene)
     "$UNITY" -batchmode -quit -projectPath "$ROOT/game" -executeMethod OBT.EditorTools.SceneBuilder.BuildGame

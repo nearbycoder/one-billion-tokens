@@ -62,7 +62,8 @@ namespace OBT.EditorTools
         void OnPreprocessAudio()
         {
             var a = (AudioImporter)assetImporter;
-            bool music = assetPath.Contains("music_");
+            // Music, the ambience bed and voice lines are long: streamed on desktop, kept compressed on the web
+            bool music = assetPath.Contains("music_") || assetPath.Contains("/vo_") || assetPath.EndsWith("/amb.ogg");
             var s = a.defaultSampleSettings;
             s.loadType = music ? AudioClipLoadType.Streaming : AudioClipLoadType.DecompressOnLoad;
             s.compressionFormat = music ? AudioCompressionFormat.Vorbis : AudioCompressionFormat.ADPCM;

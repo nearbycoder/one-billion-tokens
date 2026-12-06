@@ -10,6 +10,10 @@
   <meta property="og:title" content="1 Billion Tokens">
   <meta property="og:description" content="Shrink down inside a giant arcade coin pusher holding exactly 1,000,000,000 tokens. Dig, push and automate your way to the PAYOUT slot.">
   <meta property="og:image" content="https://nearbycoder.github.io/one-billion-tokens/img/og.jpg">
+  <meta property="og:video" content="https://nearbycoder.github.io/one-billion-tokens/trailer.mp4">
+  <meta property="og:video:type" content="video/mp4">
+  <meta property="og:video:width" content="1920">
+  <meta property="og:video:height" content="1080">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="img/icon.png">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
@@ -26,11 +30,13 @@
         <span>1 Billion Tokens</span>
       </a>
       <div class="nav-links">
+        <a href="#trailer">Trailer</a>
         <a href="#machine">The Machine</a>
         <a href="#shelves">Shelves</a>
         <a href="#gallery">Gallery</a>
         <a href="#controls">Controls</a>
         <a class="nav-gh" href="https://github.com/nearbycoder/one-billion-tokens">GitHub</a>
+        <a class="nav-play" href="play/">Play</a>
       </div>
     </nav>
 
@@ -43,14 +49,29 @@
       </div>
       <p class="tagline">Shrink down inside a giant arcade coin pusher holding exactly <strong>one billion</strong> tokens. Dig them out by hand, let the pushers shove them over the edge, and automate your way down six shelves to the glowing PAYOUT slot.</p>
       <div class="cta-row">
-        <a class="btn gold" href="https://github.com/nearbycoder/one-billion-tokens">Follow on GitHub</a>
-        <a class="btn ghost" href="#machine">Tour the machine</a>
+        <a class="btn gold" href="play/">Play free in your browser</a>
+        <a class="btn ghost" href="#trailer"><span class="tri" aria-hidden="true"></span>Watch the trailer</a>
       </div>
-      <p class="status"><span class="dot" aria-hidden="true"></span> In development · Downloads and browser play coming soon</p>
+      <p class="status"><span class="dot" aria-hidden="true"></span> Free and open source · Desktop and mobile builds coming soon</p>
     </div>
   </header>
 
   <main>
+    <section id="trailer" class="section wrap">
+      <p class="kicker">The story</p>
+      <h2>Nobody has ever cleared the Colossus</h2>
+      <p class="sub">For forty years the Coin-Pusher Colossus has sat at the back of the arcade with exactly one billion tokens on its shelves, and it has never paid out once. It talks. It gloats. Tonight it has a customer: a very small one, with bare hands and big plans.</p>
+      <div class="player">
+        <video id="trailerVideo" controls preload="none" playsinline poster="img/trailer-poster.jpg" width="1920" height="1080">
+          <source src="trailer.mp4" type="video/mp4">
+          <track kind="captions" src="trailer.vtt" srclang="en" label="English">
+          <a href="trailer.mp4">Download the trailer (MP4)</a>
+        </video>
+        <button class="play-big" id="playBig" type="button" aria-label="Play the trailer"><span aria-hidden="true"></span></button>
+      </div>
+      <p class="credit">90 seconds, captured in the game. Music, voices and sound effects made with ElevenLabs.</p>
+    </section>
+
     <section id="machine" class="section wrap">
       <p class="kicker">First-person coin-pusher incremental</p>
       <h2>A billion coins. One very big machine.</h2>
@@ -150,23 +171,26 @@
       </div>
     </section>
 
-    <section id="soon" class="section wrap">
+    <section id="play" class="section wrap">
       <div class="soon">
         <div>
-          <p class="kicker">Coming soon</p>
-          <h2>Free on every screen you own</h2>
-          <p>1 Billion Tokens is coming free to macOS, Windows, Linux, iPhone and iPad, and right here in your browser. The full source is on GitHub under the MIT license: the Unity game, the Blender scripts that build every model, and the generators for its textures and sounds.</p>
+          <p class="kicker">Free to play</p>
+          <h2>Play it right now</h2>
+          <p>1 Billion Tokens runs in any current desktop browser with WebGL 2: no install, no account, and your progress saves in the browser. Native builds for macOS, Windows, Linux, iPhone and iPad are on the way. The full source is on GitHub under the MIT license: the Unity game, the Blender scripts that build every model, and the pipelines behind its textures, music and voices.</p>
           <ul class="platforms">
-            <li>macOS</li><li>Windows</li><li>Linux</li><li>iPhone &amp; iPad</li><li>Browser</li>
+            <li class="on">Browser · out now</li><li>macOS</li><li>Windows</li><li>Linux</li><li>iPhone &amp; iPad</li>
           </ul>
         </div>
-        <a class="btn gold big" href="https://github.com/nearbycoder/one-billion-tokens">View the source</a>
+        <div class="soon-ctas">
+          <a class="btn gold big" href="play/">Play now</a>
+          <a class="btn ghost" href="https://github.com/nearbycoder/one-billion-tokens">View the source</a>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="footer wrap">
-    <p>1 Billion Tokens · Made with Unity 6 and Blender 5 · Code under the MIT license</p>
+    <p>1 Billion Tokens · Made with Unity 6 and Blender 5 · Music, voices and sound effects made with ElevenLabs · Code under the MIT license</p>
     <p class="links"><a href="support/">Support</a><a href="privacy/">Privacy</a><a href="https://github.com/nearbycoder/one-billion-tokens">GitHub</a></p>
   </footer>
 
@@ -187,6 +211,16 @@
         if (n < 0) n = 1e9;
         el.textContent = n.toLocaleString('en-US');
       }, 120);
+    })();
+
+    // The trailer starts from a big play button over the poster; native controls take over once it plays
+    (function () {
+      var v = document.getElementById('trailerVideo'), b = document.getElementById('playBig');
+      if (!v || !b) return;
+      v.controls = false;
+      function shown() { b.hidden = true; v.controls = true; }
+      b.addEventListener('click', function () { shown(); v.play(); });
+      v.addEventListener('play', shown);
     })();
 
     // Screenshots open full size in a lightbox; without script the links still open the image

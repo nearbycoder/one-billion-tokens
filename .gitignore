@@ -22,3 +22,7 @@ __pycache__/
 # The website gets these from the latest release
 site/play/
 site/trailer.mp4
+art/audio/cache/
+art/trailer/audio/
+art/trailer/footage/
+art/trailer/out/
