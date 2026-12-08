@@ -54,7 +54,7 @@
         <a class="btn ghost" id="get" href="#download">Download &amp; DroidDeck</a>
         <a class="btn ghost" href="#trailer"><span class="tri" aria-hidden="true"></span>Watch the trailer</a>
       </div>
-      <p class="status"><span class="dot" aria-hidden="true"></span> Free and open source · Browser, Windows, Linux &amp; Android (DroidDeck) out now</p>
+      <p class="status"><span class="dot" aria-hidden="true"></span> Free and open source · Browser, Windows, Mac, Linux &amp; Android (DroidDeck) out now</p>
     </div>
   </header>
 
@@ -178,9 +178,9 @@
         <div>
           <p class="kicker">Free to play</p>
           <h2>Play it right now</h2>
-          <p>1 Billion Tokens runs in any current desktop browser with WebGL 2: no install, no account, and your progress saves in the browser. Windows and Linux builds are out now too (the Linux build also plays on Android via <a href="https://github.com/Droid-Deck/DroidDeck">DroidDeck</a>), with macOS, iPhone and iPad builds on the way. The full source is on GitHub under the MIT license.</p>
+          <p>1 Billion Tokens runs in any current desktop browser with WebGL 2: no install, no account, and your progress saves in the browser. Windows, Mac and Linux builds are out now too (the Linux build also plays on Android via <a href="https://github.com/Droid-Deck/DroidDeck">DroidDeck</a>), with iPhone and iPad on the way. The full source is on GitHub under the MIT license.</p>
           <ul class="platforms">
-            <li class="on">Browser · out now</li><li class="on">Windows · out now</li><li class="on">Linux · out now</li><li class="on">Android (DroidDeck) · out now</li><li>macOS</li><li>iPhone &amp; iPad</li>
+            <li class="on">Browser · out now</li><li class="on">Windows · out now</li><li class="on">macOS · out now</li><li class="on">Linux · out now</li><li class="on">Android (DroidDeck) · out now</li><li>iPhone &amp; iPad</li>
           </ul>
         </div>
         <div class="soon-ctas">
@@ -196,6 +196,15 @@
           <p>For Windows 10 and 11 (x64). Unzip the folder anywhere and run <code>OneBillionTokens.exe</code>. There's no installer. The game isn't code-signed yet, so if SmartScreen warns you, choose <strong>More info</strong> → <strong>Run anyway</strong>.</p>
           <div class="dl-actions">
             <a class="btn gold" href="https://github.com/nearbycoder/one-billion-tokens/releases/latest/download/OneBillionTokens-Windows.zip">Download .zip</a>
+          </div>
+        </div>
+        <div class="dl-card" data-os="mac">
+          <p class="kicker">Desktop · macOS 12 or later</p>
+          <h3>Download for Mac</h3>
+          <p>One app for Apple silicon and Intel Macs. Open the disk image and drag <strong>One Billion Tokens</strong> into Applications. It's signed and notarized by Apple, so it opens without any security warnings.</p>
+          <div class="dl-actions">
+            <a class="btn gold" href="https://github.com/nearbycoder/one-billion-tokens/releases/latest/download/OneBillionTokens-Mac.dmg">Download .dmg</a>
+            <a class="btn ghost" href="https://github.com/nearbycoder/one-billion-tokens/releases/latest/download/OneBillionTokens-Mac.zip">Download .zip</a>
           </div>
         </div>
         <div class="dl-card" data-os="linux">
@@ -272,16 +281,19 @@
       box.addEventListener('click', function (e) { if (e.target === box) box.close(); });
     })();
 
-    // Highlight Android (DroidDeck), Windows or Linux and wire one-tap copy for DroidDeck's Add -> GitHub flow
+    // Highlight the visitor's platform and wire one-tap copy for DroidDeck's Add -> GitHub flow
     (function () {
       var ua = navigator.userAgent;
-      var os = /Android/i.test(ua) ? 'android' : /Windows/i.test(ua) ? 'windows' : /Linux|X11/.test(ua) ? 'linux' : '';
+      var os = /Android/i.test(ua) ? 'android'
+        : /Windows/i.test(ua) ? 'windows'
+        : /Macintosh/.test(ua) && !(navigator.maxTouchPoints > 1) ? 'mac' // iPads also say Macintosh
+        : /Linux|X11/.test(ua) ? 'linux' : '';
       var mine = os && document.querySelector('[data-os="' + os + '"]');
       if (mine) {
         mine.classList.add('mine');
         var get = document.getElementById('get');
         if (get) {
-          get.textContent = os === 'android' ? 'Install on DroidDeck' : os === 'windows' ? 'Download for Windows' : 'Download for Linux';
+          get.textContent = { android: 'Install on DroidDeck', windows: 'Download for Windows', mac: 'Download for Mac', linux: 'Download for Linux' }[os];
           get.href = os === 'android' ? '#droiddeck' : mine.querySelector('a').href;
         }
       }

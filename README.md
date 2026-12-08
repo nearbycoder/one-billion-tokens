@@ -2,7 +2,7 @@
 
 Shrink down inside the **Coin-Pusher Colossus**, a giant glass arcade coin-pusher holding **exactly `1,000,000,000` arcade tokens** on six stepped pusher shelves. Start on the operator's Service Deck with empty pockets and bare hands. Dig the token beds while chrome pusher blocks shove coins over each ledge. Buy Shelf Gate Keys to reach richer alloys further down, restore gutter chutes, token elevators, conveyors and hovering Sweeper Bots, and clear the machine all the way to the glowing PAYOUT slot.
 
-**Play it free in your browser:** [nearbycoder.github.io/one-billion-tokens/play](https://nearbycoder.github.io/one-billion-tokens/play/) · **Watch the trailer:** [nearbycoder.github.io/one-billion-tokens](https://nearbycoder.github.io/one-billion-tokens/#trailer) · **Download for Windows or Linux:** [latest release](https://github.com/nearbycoder/one-billion-tokens/releases/latest)
+**Play it free in your browser:** [nearbycoder.github.io/one-billion-tokens/play](https://nearbycoder.github.io/one-billion-tokens/play/) · **Watch the trailer:** [nearbycoder.github.io/one-billion-tokens](https://nearbycoder.github.io/one-billion-tokens/#trailer) · **Download for Windows, Mac or Linux:** [latest release](https://github.com/nearbycoder/one-billion-tokens/releases/latest)
 
 The machine talks. The Colossus is a voiced character who gloats, bargains and finally begs as you dig toward its PAYOUT slot; see [docs/STORY.md](docs/STORY.md).
 
@@ -50,6 +50,11 @@ ELEVENLABS_API_KEY=... uv run --with numpy --with scipy --with soundfile --with 
 # Rebuild Unity scene + macOS build (also supports Windows, Linux, Web, Ios)
 /Applications/Unity/Hub/Editor/6000.3.29f1/Unity.app/Contents/MacOS/Unity \
   -batchmode -quit -projectPath game -executeMethod OBT.EditorTools.Builder.CliMac
+
+# Sign and notarize the Mac app, then write OneBillionTokens-Mac.dmg and .zip (needs a Developer ID
+# Application certificate and a notarytool keychain profile)
+MAC_SIGN_IDENTITY='Developer ID Application: …' bash macos/release.sh Builds/OneBillionTokens.app dist \
+  --keychain-profile PROFILE
 ```
 
 See [docs/DESIGN.md](docs/DESIGN.md) for architecture details and automated bot / smoke testing commands.
