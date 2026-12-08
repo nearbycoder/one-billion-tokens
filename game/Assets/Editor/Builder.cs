@@ -9,7 +9,7 @@ using UnityEngine;
 
 namespace OBT.EditorTools
 {
-    /// Multi-platform build commands for macOS, Windows, Linux, WebGL (GitHub Pages), and iOS (iPhone & iPad).
+    /// Multi-platform build commands for macOS, Windows, Linux, WebGL (GitHub Pages), Android (APK) and iOS (iPhone & iPad).
     /// CLI: Unity -batchmode -quit -projectPath game -executeMethod OBT.EditorTools.Builder.Mac
     public static class Builder
     {
@@ -41,6 +41,77 @@ namespace OBT.EditorTools
             PlayerSettings.WebGL.initialMemorySize = 256;
             PlayerSettings.WebGL.powerPreference = WebGLPowerPreference.HighPerformance;
             Build(BuildTarget.WebGL, "Web");
+        }
+
+        /// Makes Android/OneBillionTokens-Android.apk for sideloading. Signed with OBT_KEYSTORE (alias OBT_KEY_ALIAS or
+        /// "onebilliontokens") when set, otherwise with the debug key. Its password is read from the file named by
+        /// OBT_KEYSTORE_PASS_FILE: Unity prints every environment variable to the log when Gradle fails. Phones only
+        /// install an update signed with the same key, so keep the release keystore safe. OBT_BUILD is the version
+        /// code; raise it for every new APK.
+        [MenuItem("One Billion Tokens/Build/Android (APK)")]
+        public static void Android()
+        {
+            var android = NamedBuildTarget.Android;
+            PlayerSettings.SetApplicationIdentifier(android, "com.nearbycoder.onebilliontokens");
+            PlayerSettings.SetScriptingBackend(android, ScriptingImplementation.IL2CPP);
+            PlayerSettings.Android.targetArchitectures = AndroidArchitecture.ARM64;
+            PlayerSettings.Android.bundleVersionCode =
+                int.TryParse(Environment.GetEnvironmentVariable("OBT_BUILD"), out int code) ? code : 1;
+            EditorUserBuildSettings.buildAppBundle = false;
+            EditorUserBuildSettings.exportAsGoogleAndroidProject = false;
+            // Fills the whole screen, camera hole and all: Unity only hides the status bar when the game draws there.
+            // The HUD and menus keep to Screen.safeArea (UI/SafeArea.cs).
+            PlayerSettings.Android.renderOutsideSafeArea = true;
+            // With predictive back on, Android keeps the Back button from the game. Off, it arrives as Escape and pauses.
+            PlayerSettings.Android.predictiveBackSupport = false;
+            PlayerSettings.defaultInterfaceOrientation = UIOrientation.AutoRotation;
+            PlayerSettings.allowedAutorotateToPortrait = PlayerSettings.allowedAutorotateToPortraitUpsideDown = false;
+            PlayerSettings.allowedAutorotateToLandscapeLeft = PlayerSettings.allowedAutorotateToLandscapeRight = true;
+
+            // Made by art/android/icons.py. The launcher crops the two-layer icon to the phone's own shape.
+            Texture2D Art(string n) => AssetDatabase.LoadAssetAtPath<Texture2D>($"Assets/Art/{n}.png");
+            Texture2D back = Art("Android/IconBack"), fore = Art("Android/IconFore"), round = Art("Android/IconRound"),
+                      legacy = Art("AppIcon");
+            foreach (var kind in PlayerSettings.GetSupportedIconKinds(android))
+            {
+                var icons = PlayerSettings.GetPlatformIcons(android, kind);
+                foreach (var icon in icons)
+                    if (icon.maxLayerCount > 1) icon.SetTextures(back, fore);
+                    else icon.SetTextures(kind.ToString().Contains("Round") ? round : legacy);
+                PlayerSettings.SetPlatformIcons(android, kind, icons);
+            }
+
+            string keystore = Environment.GetEnvironmentVariable("OBT_KEYSTORE");
+            bool signed = !string.IsNullOrEmpty(keystore);
+            PlayerSettings.Android.useCustomKeystore = signed;
+            if (signed)
+            {
+                string passFile = Environment.GetEnvironmentVariable("OBT_KEYSTORE_PASS_FILE");
+                if (string.IsNullOrEmpty(passFile) || !File.Exists(passFile))
+                    throw new InvalidOperationException("Set OBT_KEYSTORE_PASS_FILE to the file that holds the keystore password.");
+                PlayerSettings.Android.keystoreName = keystore;
+                PlayerSettings.Android.keystorePass = PlayerSettings.Android.keyaliasPass = File.ReadAllText(passFile).Trim();
+                PlayerSettings.Android.keyaliasName = Environment.GetEnvironmentVariable("OBT_KEY_ALIAS") ?? "onebilliontokens";
+            }
+            else Debug.LogWarning("OBT Android: no OBT_KEYSTORE, so the APK is signed with the debug key");
+            bool ok;
+            try
+            {
+                ok = Build(BuildTarget.Android, "Android/OneBillionTokens-Android.apk", exitOnFail: false);
+            }
+            finally
+            {
+                // The keystore's path is personal: don't leave it in the project settings.
+                PlayerSettings.Android.useCustomKeystore = false;
+                PlayerSettings.Android.keystoreName = PlayerSettings.Android.keyaliasName = "";
+                PlayerSettings.Android.keystorePass = PlayerSettings.Android.keyaliasPass = "";
+                AssetDatabase.SaveAssets();
+                // Unity writes the password into the Gradle project it generates under Library. Delete the file rather
+                // than blank the password: the next build sees it missing and writes it again.
+                string gradle = Path.GetFullPath(Path.Combine(Application.dataPath, "../Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/build.gradle"));
+                if (File.Exists(gradle)) File.Delete(gradle);
+            }
+            if (!ok && Application.isBatchMode) EditorApplication.Exit(3);
         }
 
         [MenuItem("One Billion Tokens/Build/iOS (iPhone & iPad)")]
@@ -106,7 +177,7 @@ namespace OBT.EditorTools
         }
 #endif
 
-        static void Build(BuildTarget target, string relOut)
+        static bool Build(BuildTarget target, string relOut, bool exitOnFail = true)
         {
             ProjectSetup.Identity();
             AlwaysInclude(
@@ -138,7 +209,9 @@ namespace OBT.EditorTools
                 targetGroup = group
             });
             Debug.Log($"OBT BUILD {target}: {rep.summary.result} ({rep.summary.totalSize / 1000000}MB, errors={rep.summary.totalErrors}, time={rep.summary.totalTime})");
-            if (rep.summary.result != BuildResult.Succeeded && Application.isBatchMode) EditorApplication.Exit(3);
+            bool ok = rep.summary.result == BuildResult.Succeeded;
+            if (!ok && exitOnFail && Application.isBatchMode) EditorApplication.Exit(3);
+            return ok;
         }
 
         static void AlwaysInclude(params string[] names)

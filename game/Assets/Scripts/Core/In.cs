@@ -95,7 +95,9 @@ namespace OBT
             else if (G != null && (G.leftStick.ReadValue().sqrMagnitude > 0.1f || G.rightStick.ReadValue().sqrMagnitude > 0.1f ||
                                    G.dpad.ReadValue().sqrMagnitude > 0.1f || AnyPadButton))
                 Pick(Device.Pad);
-            else if ((K != null && K.anyKey.wasPressedThisFrame) || (click && Device != Device.Touch))
+            // A phone's Back button arrives as Escape: it pauses, but it doesn't mean a keyboard is in use
+            else if ((K != null && K.anyKey.wasPressedThisFrame && !(Application.isMobilePlatform && K.escapeKey.wasPressedThisFrame)) ||
+                     (click && Device != Device.Touch))
                 Pick(Device.Keys);
         }
 

@@ -16,7 +16,7 @@ namespace OBT
         public VisualElement Hud => hud;
         public readonly List<(VisualElement e, string id, int slot)> Taps = new List<(VisualElement, string, int)>();
 
-        VisualElement root, hud, flash, reticle, promptBox, chargeBox, chargeFill, flowFill, bagFill, pumpBox, pumpFill;
+        VisualElement root, hud, flash, reticle, promptBox, chargeBox, chargeFill, flowFill, bagFill, pumpBox, pumpFill, touchPause;
         VisualElement boostsRow, toastWrap, bannerBox, calloutBox, popWrap, nextUpBox, nextUpFill;
         Label taskTitle, taskProg, creditsLbl, rateLbl, remLbl, floorLbl, timeLbl, lvlLbl, xpText;
         Label promptLbl, chargeLbl, flowLbl, bagLbl, pumpLbl, shopHint, treeHint, statsHint;
@@ -51,7 +51,7 @@ namespace OBT
             Game.PopText += ShowCallout;
             Game.ScoopedEvt += n => popAccCount += n;
             // Force a hint rebuild on device change. Not null: null already means "hidden", so it would never re-hide.
-            In.Changed += () => { hudDirty = true; hintsFor = "?"; lastPrompt = null; };
+            In.Changed += () => { hudDirty = true; hintsFor = "?"; lastPrompt = null; touchPause.Show(In.Device == Device.Touch); };
 
             Open("menu");
         }
@@ -94,9 +94,10 @@ namespace OBT
             xpText = lvr.L("0 PTS", "pts-badge h");
             xpFill = lvCard.Bar("bar sm cyan").fill;
             boostsRow = tr.E("boosts");
-            var tPause = tr.E("touch-pause", true);
-            tPause.Ic("pause", "ic");
-            Taps.Add((tPause, "pause", -1));
+            touchPause = tr.E("touch-pause", true);
+            touchPause.Ic("pause", "ic");
+            touchPause.Show(In.Device == Device.Touch); // the only way into the pause menu without keys or a pad
+            Taps.Add((touchPause, "pause", -1));
 
             // ---- Center: Dynamic Reticle + Floating +Tokens Popups + Callout + Charge Bar + Prompt ----
             reticle = hud.E("reticle");
@@ -251,7 +252,7 @@ namespace OBT
         string lastPrompt;
         readonly List<(Label lbl, int secs)> boostLbls = new List<(Label, int)>();
 
-        void Update() { long pt = Perf.T; Tick(); Perf.Add(Perf.K.Ui, pt); }
+        void Update() { long pt = Perf.T; SafeArea(); Tick(); Perf.Add(Perf.K.Ui, pt); }
 
         void Tick()
         {

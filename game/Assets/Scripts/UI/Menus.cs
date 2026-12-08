@@ -180,6 +180,7 @@ namespace OBT
                 case "about":    AboutMenu(veil); break;
                 case "victory":  VictoryMenu(veil); break;
             }
+            InsetScreen(veil);
             refresh?.Invoke();
             if (keep > 0f && layer.Q<ScrollView>() is ScrollView sv)
                 sv.schedule.Execute(() => sv.scrollOffset = new Vector2(0, keep)).StartingIn(1);

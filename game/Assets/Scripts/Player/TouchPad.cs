@@ -132,8 +132,9 @@ namespace OBT
             {
                 f.on = "stick";
                 stick.Show(true);
-                stick.style.left = q.x - 90f;
-                stick.style.top = q.y - 90f;
+                var at = pad.WorldToLocal(q); // the pad sits inside the phone's safe area, not at the screen corner
+                stick.style.left = at.x - 90f;
+                stick.style.top = at.y - 90f;
                 knob.style.translate = new Translate(0, 0);
             }
             else

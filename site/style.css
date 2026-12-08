@@ -149,10 +149,10 @@ kbd { display: inline-block; min-width: 26px; margin: 2px 2px 2px 0; padding: 1p
 .platforms li.on { color: #1a1326; background: var(--gold); border-color: #fff0a8; }
 .soon-ctas { display: flex; flex-direction: column; gap: 12px; }
 .dl-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 22px; }
-.dl-card.wide { grid-column: 1 / -1; }
-.dl-card.wide p { max-width: 780px; }
+.dl-card.span2 { grid-column: span 2; }
 @media (max-width: 1040px) {
   .dl-grid { grid-template-columns: 1fr; }
+  .dl-card.span2 { grid-column: auto; }
   .dl-card p { max-width: 780px; }
 }
 .dl-card { display: flex; flex-direction: column; gap: 12px; padding: 30px 32px; border-radius: 20px; background: var(--panel); border: 1.5px solid var(--line); }

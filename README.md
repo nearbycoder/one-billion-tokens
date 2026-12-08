@@ -2,7 +2,7 @@
 
 Shrink down inside the **Coin-Pusher Colossus**, a giant glass arcade coin-pusher holding **exactly `1,000,000,000` arcade tokens** on six stepped pusher shelves. Start on the operator's Service Deck with empty pockets and bare hands. Dig the token beds while chrome pusher blocks shove coins over each ledge. Buy Shelf Gate Keys to reach richer alloys further down, restore gutter chutes, token elevators, conveyors and hovering Sweeper Bots, and clear the machine all the way to the glowing PAYOUT slot.
 
-**Play it free in your browser:** [nearbycoder.github.io/one-billion-tokens/play](https://nearbycoder.github.io/one-billion-tokens/play/) · **Watch the trailer:** [nearbycoder.github.io/one-billion-tokens](https://nearbycoder.github.io/one-billion-tokens/#trailer) · **Download for Windows, Mac or Linux:** [latest release](https://github.com/nearbycoder/one-billion-tokens/releases/latest)
+**Play it free in your browser:** [nearbycoder.github.io/one-billion-tokens/play](https://nearbycoder.github.io/one-billion-tokens/play/) · **Watch the trailer:** [nearbycoder.github.io/one-billion-tokens](https://nearbycoder.github.io/one-billion-tokens/#trailer) · **Download for Windows, Mac, Linux or Android:** [latest release](https://github.com/nearbycoder/one-billion-tokens/releases/latest)
 
 The machine talks. The Colossus is a voiced character who gloats, bargains and finally begs as you dig toward its PAYOUT slot; see [docs/STORY.md](docs/STORY.md).
 
@@ -55,6 +55,13 @@ ELEVENLABS_API_KEY=... uv run --with numpy --with scipy --with soundfile --with 
 # Application certificate and a notarytool keychain profile)
 MAC_SIGN_IDENTITY='Developer ID Application: …' bash macos/release.sh Builds/OneBillionTokens.app dist \
   --keychain-profile PROFILE
+
+# Android APK for sideloading, signed with your release keystore (without OBT_KEYSTORE it uses the debug
+# key). Phones only install updates signed with the same key. Remake the launcher icons with
+# uv run art/android/icons.py
+OBT_KEYSTORE=path/to/release.keystore OBT_KEYSTORE_PASS_FILE=path/to/password.txt OBT_BUILD=1 \
+  /Applications/Unity/Hub/Editor/6000.3.29f1/Unity.app/Contents/MacOS/Unity \
+  -batchmode -quit -projectPath game -buildTarget Android -executeMethod OBT.EditorTools.Builder.Android
 ```
 
 See [docs/DESIGN.md](docs/DESIGN.md) for architecture details and automated bot / smoke testing commands.
