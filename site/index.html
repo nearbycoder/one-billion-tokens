@@ -54,7 +54,7 @@
         <a class="btn ghost" id="get" href="#download">Download &amp; DroidDeck</a>
         <a class="btn ghost" href="#trailer"><span class="tri" aria-hidden="true"></span>Watch the trailer</a>
       </div>
-      <p class="status"><span class="dot" aria-hidden="true"></span> Free and open source · Browser, Linux &amp; Android (DroidDeck) out now</p>
+      <p class="status"><span class="dot" aria-hidden="true"></span> Free and open source · Browser, Windows, Linux &amp; Android (DroidDeck) out now</p>
     </div>
   </header>
 
@@ -178,9 +178,9 @@
         <div>
           <p class="kicker">Free to play</p>
           <h2>Play it right now</h2>
-          <p>1 Billion Tokens runs in any current desktop browser with WebGL 2: no install, no account, and your progress saves in the browser. The Linux x86_64 build is also out now (playable on Linux PCs and on Android via <a href="https://github.com/Droid-Deck/DroidDeck">DroidDeck</a>), with macOS, Windows, iPhone and iPad builds on the way. The full source is on GitHub under the MIT license.</p>
+          <p>1 Billion Tokens runs in any current desktop browser with WebGL 2: no install, no account, and your progress saves in the browser. Windows and Linux builds are out now too (the Linux build also plays on Android via <a href="https://github.com/Droid-Deck/DroidDeck">DroidDeck</a>), with macOS, iPhone and iPad builds on the way. The full source is on GitHub under the MIT license.</p>
           <ul class="platforms">
-            <li class="on">Browser · out now</li><li class="on">Linux · out now</li><li class="on">Android (DroidDeck) · out now</li><li>macOS</li><li>Windows</li><li>iPhone &amp; iPad</li>
+            <li class="on">Browser · out now</li><li class="on">Windows · out now</li><li class="on">Linux · out now</li><li class="on">Android (DroidDeck) · out now</li><li>macOS</li><li>iPhone &amp; iPad</li>
           </ul>
         </div>
         <div class="soon-ctas">
@@ -190,15 +190,13 @@
       </div>
 
       <div class="dl-grid" id="download">
-        <div class="dl-card" id="droiddeck" data-os="android">
-          <p class="kicker">Android · via DroidDeck</p>
-          <h3>Install on DroidDeck</h3>
-          <p>Run the Linux build on Android phones and handhelds with <a href="https://github.com/Droid-Deck/DroidDeck">DroidDeck</a>. Copy the repo below, then in DroidDeck open <strong>Desktop</strong> → <strong>Add</strong> → <strong>GitHub</strong>, paste <code>nearbycoder/one-billion-tokens</code> and tap <strong>Add</strong> — DroidDeck downloads the x86_64 AppImage, runs it through FEX, and checks for updates automatically.</p>
+        <div class="dl-card" data-os="windows">
+          <p class="kicker">Desktop · 64-bit Windows</p>
+          <h3>Download for Windows</h3>
+          <p>For Windows 10 and 11 (x64). Unzip the folder anywhere and run <code>OneBillionTokens.exe</code>. There's no installer. The game isn't code-signed yet, so if SmartScreen warns you, choose <strong>More info</strong> → <strong>Run anyway</strong>.</p>
           <div class="dl-actions">
-            <button class="btn gold" type="button" data-copy="nearbycoder/one-billion-tokens">Copy repo for DroidDeck</button>
-            <a class="btn ghost" href="https://github.com/nearbycoder/one-billion-tokens/releases/latest/download/OneBillionTokens-x86_64.AppImage">Download .AppImage</a>
+            <a class="btn gold" href="https://github.com/nearbycoder/one-billion-tokens/releases/latest/download/OneBillionTokens-Windows.zip">Download .zip</a>
           </div>
-          <p class="dl-note">Or download the <code>.AppImage</code> and pick it under <strong>Desktop → Add → AppImage</strong>.</p>
         </div>
         <div class="dl-card" data-os="linux">
           <p class="kicker">Desktop · 64-bit Linux</p>
@@ -208,6 +206,16 @@
             <a class="btn gold" href="https://github.com/nearbycoder/one-billion-tokens/releases/latest/download/OneBillionTokens-x86_64.AppImage">Download .AppImage</a>
             <a class="btn ghost" href="https://github.com/nearbycoder/one-billion-tokens/releases/latest/download/OneBillionTokens-Linux.tar.gz">Download .tar.gz</a>
           </div>
+        </div>
+        <div class="dl-card wide" id="droiddeck" data-os="android">
+          <p class="kicker">Android · via DroidDeck</p>
+          <h3>Install on DroidDeck</h3>
+          <p>Run the Linux build on Android phones and handhelds with <a href="https://github.com/Droid-Deck/DroidDeck">DroidDeck</a>. Copy the repo below, then in DroidDeck open <strong>Desktop</strong> → <strong>Add</strong> → <strong>GitHub</strong>, paste <code>nearbycoder/one-billion-tokens</code> and tap <strong>Add</strong> — DroidDeck downloads the x86_64 AppImage, runs it through FEX, and checks for updates automatically.</p>
+          <div class="dl-actions">
+            <button class="btn gold" type="button" data-copy="nearbycoder/one-billion-tokens">Copy repo for DroidDeck</button>
+            <a class="btn ghost" href="https://github.com/nearbycoder/one-billion-tokens/releases/latest/download/OneBillionTokens-x86_64.AppImage">Download .AppImage</a>
+          </div>
+          <p class="dl-note">Or download the <code>.AppImage</code> and pick it under <strong>Desktop → Add → AppImage</strong>.</p>
         </div>
       </div>
     </section>
@@ -264,16 +272,16 @@
       box.addEventListener('click', function (e) { if (e.target === box) box.close(); });
     })();
 
-    // Highlight Android (DroidDeck) or Linux and wire one-tap copy for DroidDeck's Add -> GitHub flow
+    // Highlight Android (DroidDeck), Windows or Linux and wire one-tap copy for DroidDeck's Add -> GitHub flow
     (function () {
       var ua = navigator.userAgent;
-      var os = /Android/i.test(ua) ? 'android' : /Linux|X11/.test(ua) ? 'linux' : '';
+      var os = /Android/i.test(ua) ? 'android' : /Windows/i.test(ua) ? 'windows' : /Linux|X11/.test(ua) ? 'linux' : '';
       var mine = os && document.querySelector('[data-os="' + os + '"]');
       if (mine) {
         mine.classList.add('mine');
         var get = document.getElementById('get');
         if (get) {
-          get.textContent = os === 'android' ? 'Install on DroidDeck' : 'Download for Linux';
+          get.textContent = os === 'android' ? 'Install on DroidDeck' : os === 'windows' ? 'Download for Windows' : 'Download for Linux';
           get.href = os === 'android' ? '#droiddeck' : mine.querySelector('a').href;
         }
       }

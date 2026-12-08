@@ -2,7 +2,7 @@
 
 Shrink down inside the **Coin-Pusher Colossus**, a giant glass arcade coin-pusher holding **exactly `1,000,000,000` arcade tokens** on six stepped pusher shelves. Start on the operator's Service Deck with empty pockets and bare hands. Dig the token beds while chrome pusher blocks shove coins over each ledge. Buy Shelf Gate Keys to reach richer alloys further down, restore gutter chutes, token elevators, conveyors and hovering Sweeper Bots, and clear the machine all the way to the glowing PAYOUT slot.
 
-**Play it free in your browser:** [nearbycoder.github.io/one-billion-tokens/play](https://nearbycoder.github.io/one-billion-tokens/play/) · **Watch the trailer:** [nearbycoder.github.io/one-billion-tokens](https://nearbycoder.github.io/one-billion-tokens/#trailer)
+**Play it free in your browser:** [nearbycoder.github.io/one-billion-tokens/play](https://nearbycoder.github.io/one-billion-tokens/play/) · **Watch the trailer:** [nearbycoder.github.io/one-billion-tokens](https://nearbycoder.github.io/one-billion-tokens/#trailer) · **Download for Windows or Linux:** [latest release](https://github.com/nearbycoder/one-billion-tokens/releases/latest)
 
 The machine talks. The Colossus is a voiced character who gloats, bargains and finally begs as you dig toward its PAYOUT slot; see [docs/STORY.md](docs/STORY.md).
 
